@@ -18,106 +18,171 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:dec32a0cd58ef418ffcfbdce783e15ef@uralcampus-calendar-pages
+UID:e60640aafd13786b687215c907b19928@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261118T135000
-DTEND;TZID=Asia/Yekaterinburg:20261118T152000
-SUMMARY:Архитектура зданий и сооружений (Пр
- актика)
+DTSTART;TZID=Asia/Yekaterinburg:20261201T120000
+DTEND;TZID=Asia/Yekaterinburg:20261201T133000
+SUMMARY:Химия (Лаб.)
+LOCATION:ауд. 208\, Кожзаводская 1
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: С-216\nПара: 3 пара\nДополнительн
+ о: Батовская Е. К.\nURALCAMPUS_SYNC_ID:e60640aafd13786b687215
+ c907b19928\nURALCAMPUS_SOURCE:inueco:group:a09d1d69-282f-11ed-ad61-04421a
+ cb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:9faca83cd372ecbaa2155d8558df367b@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261201T135000
+DTEND;TZID=Asia/Yekaterinburg:20261201T152000
+SUMMARY:Сопротивление материалов (Лаб.)
 LOCATION:ауд. 208\, Кожзаводская 1
 DESCRIPTION:Источник: Урал Кампус (Университе
  т)\nГруппа: С-216\nПара: 4 пара\nДополнительн
- о: Буров А. Г.\nURALCAMPUS_SYNC_ID:dec32a0cd58ef418ffcfbdce783e15
- ef\nURALCAMPUS_SOURCE:inueco:group:a09d1d69-282f-11ed-ad61-04421acb877d
+ о: Терещук С.В.\nURALCAMPUS_SYNC_ID:9faca83cd372ecbaa2155d8558d
+ f367b\nURALCAMPUS_SOURCE:inueco:group:a09d1d69-282f-11ed-ad61-04421acb877
+ d
 END:VEVENT
 BEGIN:VEVENT
-UID:db247ba042092c174bf4cfbd91fbbc3b@uralcampus-calendar-pages
+UID:0c7a781182c59c519a0210c12c03b949@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261118T153000
-DTEND;TZID=Asia/Yekaterinburg:20261118T170000
-SUMMARY:Строительные материалы (Лекция)
-LOCATION:ауд. 213\, Кожзаводская 1
+DTSTART;TZID=Asia/Yekaterinburg:20261201T153000
+DTEND;TZID=Asia/Yekaterinburg:20261201T170000
+SUMMARY:Сопротивление материалов (Лаб.)
+LOCATION:ауд. 208\, Кожзаводская 1
 DESCRIPTION:Источник: Урал Кампус (Университе
  т)\nГруппа: С-216\nПара: 5 пара\nДополнительн
- о: Радаев Е.В.\nURALCAMPUS_SYNC_ID:db247ba042092c174bf4cfbd91fbb
- c3b\nURALCAMPUS_SOURCE:inueco:group:a09d1d69-282f-11ed-ad61-04421acb877d
+ о: Терещук С.В.\nURALCAMPUS_SYNC_ID:0c7a781182c59c519a0210c12c0
+ 3b949\nURALCAMPUS_SOURCE:inueco:group:a09d1d69-282f-11ed-ad61-04421acb877
+ d
 END:VEVENT
 BEGIN:VEVENT
-UID:2abcd5fa739bc0ea90be6aea67443494@uralcampus-calendar-pages
+UID:f643eda9178869a72cd98bf08ff516af@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261118T171000
-DTEND;TZID=Asia/Yekaterinburg:20261118T182000
-SUMMARY:Строительные материалы (Практика)
-LOCATION:ауд. 213\, Кожзаводская 1
+DTSTART;TZID=Asia/Yekaterinburg:20261201T171000
+DTEND;TZID=Asia/Yekaterinburg:20261201T182000
+SUMMARY:Сопротивление материалов (Лаб.)
+LOCATION:ауд. 208\, Кожзаводская 1
 DESCRIPTION:Источник: Урал Кампус (Университе
  т)\nГруппа: С-216\nПара: 6 пара\nДополнительн
- о: Радаев Е.В.\nURALCAMPUS_SYNC_ID:2abcd5fa739bc0ea90be6aea67443
- 494\nURALCAMPUS_SOURCE:inueco:group:a09d1d69-282f-11ed-ad61-04421acb877d
+ о: Терещук С.В.\nURALCAMPUS_SYNC_ID:f643eda9178869a72cd98bf08ff
+ 516af\nURALCAMPUS_SOURCE:inueco:group:a09d1d69-282f-11ed-ad61-04421acb877
+ d
 END:VEVENT
 BEGIN:VEVENT
-UID:4ea36a3f5dced85735ead570f3e30ed6@uralcampus-calendar-pages
+UID:10be7115fa8d00612b9b4a8d805d4109@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261119T135000
-DTEND;TZID=Asia/Yekaterinburg:20261119T152000
+DTSTART;TZID=Asia/Yekaterinburg:20261202T120000
+DTEND;TZID=Asia/Yekaterinburg:20261202T133000
+SUMMARY:Строительные материалы (Практика)
+LOCATION:ауд. 0
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: С-216\nПара: 3 пара\nДополнительн
+ о: Радаев Е.В.\nURALCAMPUS_SYNC_ID:10be7115fa8d00612b9b4a8d805d4
+ 109\nURALCAMPUS_SOURCE:inueco:group:a09d1d69-282f-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:e6a0187fcd75324bf3d80af1b0936880@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261202T135000
+DTEND;TZID=Asia/Yekaterinburg:20261202T152000
+SUMMARY:Строительные материалы (Практика)
+LOCATION:ауд. 0
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: С-216\nПара: 4 пара\nДополнительн
+ о: Радаев Е.В.\nURALCAMPUS_SYNC_ID:e6a0187fcd75324bf3d80af1b0936
+ 880\nURALCAMPUS_SOURCE:inueco:group:a09d1d69-282f-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:c846318f4512b7bc359cb26323dc8e57@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261202T153000
+DTEND;TZID=Asia/Yekaterinburg:20261202T170000
+SUMMARY:Строительные материалы (Лаб.)
+LOCATION:ауд. 0
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: С-216\nПара: 5 пара\nДополнительн
+ о: Радаев Е.В.\nURALCAMPUS_SYNC_ID:c846318f4512b7bc359cb26323dc8
+ e57\nURALCAMPUS_SOURCE:inueco:group:a09d1d69-282f-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:36b2bbc87d8ff9de90ba46524b4b9954@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261203T135000
+DTEND;TZID=Asia/Yekaterinburg:20261203T152000
 SUMMARY:Оздоровительная рекреационная двиг
  ательная активность (Практика)
 LOCATION:ауд. 407\, Кожзаводская 1
 DESCRIPTION:Источник: Урал Кампус (Университе
  т)\nГруппа: С-216\nПара: 4 пара\nДополнительн
- о: Васильев С. А.\nURALCAMPUS_SYNC_ID:4ea36a3f5dced85735ead570
- f3e30ed6\nURALCAMPUS_SOURCE:inueco:group:a09d1d69-282f-11ed-ad61-04421acb
+ о: Васильев С. А.\nURALCAMPUS_SYNC_ID:36b2bbc87d8ff9de90ba4652
+ 4b4b9954\nURALCAMPUS_SOURCE:inueco:group:a09d1d69-282f-11ed-ad61-04421acb
  877d
 END:VEVENT
 BEGIN:VEVENT
-UID:451c1b2dbfe5f748d32421df2b51b440@uralcampus-calendar-pages
+UID:836f0b777b96ec9de1eb10079b3dc6a0@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261119T153000
-DTEND;TZID=Asia/Yekaterinburg:20261119T170000
-SUMMARY:Инженерная и компьютерная графика (
- Лаб.)
-LOCATION:ауд. 201\, Кожзаводская 1
-DESCRIPTION:Источник: Урал Кампус (Университе
- т)\nГруппа: С-216\nПара: 5 пара\nДополнительн
- о: Зязев Е. В.\nURALCAMPUS_SYNC_ID:451c1b2dbfe5f748d32421df2b51b4
- 40\nURALCAMPUS_SOURCE:inueco:group:a09d1d69-282f-11ed-ad61-04421acb877d
-END:VEVENT
-BEGIN:VEVENT
-UID:d2290d52b518d20ac9948eddaf7c8d1c@uralcampus-calendar-pages
-DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261119T171000
-DTEND;TZID=Asia/Yekaterinburg:20261119T182000
-SUMMARY:Инженерная и компьютерная графика (
- Лаб.)
-LOCATION:ауд. 201\, Кожзаводская 1
-DESCRIPTION:Источник: Урал Кампус (Университе
- т)\nГруппа: С-216\nПара: 6 пара\nДополнительн
- о: Зязев Е. В.\nURALCAMPUS_SYNC_ID:d2290d52b518d20ac9948eddaf7c8d
- 1c\nURALCAMPUS_SOURCE:inueco:group:a09d1d69-282f-11ed-ad61-04421acb877d
-END:VEVENT
-BEGIN:VEVENT
-UID:7e0fdf13ad29b9f1f723ce2b5c084ec6@uralcampus-calendar-pages
-DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261120T135000
-DTEND;TZID=Asia/Yekaterinburg:20261120T152000
+DTSTART;TZID=Asia/Yekaterinburg:20261204T120000
+DTEND;TZID=Asia/Yekaterinburg:20261204T133000
 SUMMARY:Высшая математика (Практика)
-LOCATION:ауд. 213\, Кожзаводская 1
+LOCATION:ауд. 317\, Комсомольский проспект 113А
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: С-216\nПара: 3 пара\nДополнительн
+ о: Завьялов О. Г.\nURALCAMPUS_SYNC_ID:836f0b777b96ec9de1eb1007
+ 9b3dc6a0\nURALCAMPUS_SOURCE:inueco:group:a09d1d69-282f-11ed-ad61-04421acb
+ 877d
+END:VEVENT
+BEGIN:VEVENT
+UID:8d1392e9263a4f0633793b6515ff149f@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261204T135000
+DTEND;TZID=Asia/Yekaterinburg:20261204T152000
+SUMMARY:Высшая математика (Практика)
+LOCATION:ауд. 317\, Комсомольский проспект 113А
 DESCRIPTION:Источник: Урал Кампус (Университе
  т)\nГруппа: С-216\nПара: 4 пара\nДополнительн
- о: Завьялов О. Г.\nURALCAMPUS_SYNC_ID:7e0fdf13ad29b9f1f723ce2b
- 5c084ec6\nURALCAMPUS_SOURCE:inueco:group:a09d1d69-282f-11ed-ad61-04421acb
+ о: Завьялов О. Г.\nURALCAMPUS_SYNC_ID:8d1392e9263a4f0633793b65
+ 15ff149f\nURALCAMPUS_SOURCE:inueco:group:a09d1d69-282f-11ed-ad61-04421acb
  877d
 END:VEVENT
 BEGIN:VEVENT
-UID:22a84c2d399308a9f0f64bd9582b7d5a@uralcampus-calendar-pages
+UID:59085e402a380ac14117b5293a410d28@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261120T153000
-DTEND;TZID=Asia/Yekaterinburg:20261120T170000
-SUMMARY:Высшая математика (Практика)
-LOCATION:ауд. 213\, Кожзаводская 1
+DTSTART;TZID=Asia/Yekaterinburg:20261204T153000
+DTEND;TZID=Asia/Yekaterinburg:20261204T170000
+SUMMARY:Оздоровительная рекреационная двиг
+ ательная активность (Практика)
+LOCATION:ауд. 504\, Комсомольский проспект 113А
 DESCRIPTION:Источник: Урал Кампус (Университе
  т)\nГруппа: С-216\nПара: 5 пара\nДополнительн
- о: Завьялов О. Г.\nURALCAMPUS_SYNC_ID:22a84c2d399308a9f0f64bd9
- 582b7d5a\nURALCAMPUS_SOURCE:inueco:group:a09d1d69-282f-11ed-ad61-04421acb
+ о: Васильев С. А.\nURALCAMPUS_SYNC_ID:59085e402a380ac14117b529
+ 3a410d28\nURALCAMPUS_SOURCE:inueco:group:a09d1d69-282f-11ed-ad61-04421acb
  877d
+END:VEVENT
+BEGIN:VEVENT
+UID:b1f4eae1ccf0ca7d171e6bfce33c9009@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261205T120000
+DTEND;TZID=Asia/Yekaterinburg:20261205T133000
+SUMMARY:Физика (Практика)
+LOCATION:ауд. 108\, Кожзаводская 1
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: С-216\nПара: 3 пара\nДополнительн
+ о: Епишков Е. Н.\nURALCAMPUS_SYNC_ID:b1f4eae1ccf0ca7d171e6bfce3
+ 3c9009\nURALCAMPUS_SOURCE:inueco:group:a09d1d69-282f-11ed-ad61-04421acb87
+ 7d
+END:VEVENT
+BEGIN:VEVENT
+UID:a9cad0ad0ce834b48e8b5854ed7b8422@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261205T134000
+DTEND;TZID=Asia/Yekaterinburg:20261205T151000
+SUMMARY:Физика (Практика)
+LOCATION:ауд. 108\, Кожзаводская 1
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: С-216\nПара: 4 пара\nДополнительн
+ о: Епишков Е. Н.\nURALCAMPUS_SYNC_ID:a9cad0ad0ce834b48e8b5854ed
+ 7b8422\nURALCAMPUS_SOURCE:inueco:group:a09d1d69-282f-11ed-ad61-04421acb87
+ 7d
 END:VEVENT
 END:VCALENDAR

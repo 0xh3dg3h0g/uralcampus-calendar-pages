@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-X-WR-CALNAME:Группа: ЮЗ-268
+X-WR-CALNAME:Группа: ЮЗ-268\, ЮЗ-268а
 X-WR-TIMEZONE:Asia/Yekaterinburg
 BEGIN:VTIMEZONE
 TZID:Asia/Yekaterinburg
@@ -17,4 +17,46 @@ TZNAME:+05
 DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:d843184c75308d09108d0f53ae787d0e@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261130T153000
+DTEND;TZID=Asia/Yekaterinburg:20261130T170000
+SUMMARY:Конституционное право России (Аудит
+ орные занятия)
+LOCATION:ауд. 1\, Новый Уренгой
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ЮЗ-268\, ЮЗ-268а\nПара: 5 пара\nДополните
+ льно: Устинова Г.И.\nURALCAMPUS_SYNC_ID:d843184c75308d09108
+ d0f53ae787d0e\nURALCAMPUS_SOURCE:preco:group:c285e5eb-8e9a-11ee-ad7d-0442
+ 1acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:279ce72dc81330878e246d2320ff67a4@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261130T171000
+DTEND;TZID=Asia/Yekaterinburg:20261130T182000
+SUMMARY:Конституционное право России (Аудит
+ орные занятия)
+LOCATION:ауд. 1\, Новый Уренгой
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ЮЗ-268\, ЮЗ-268а\nПара: 6 пара\nДополните
+ льно: Устинова Г.И.\nURALCAMPUS_SYNC_ID:279ce72dc81330878e2
+ 46d2320ff67a4\nURALCAMPUS_SOURCE:preco:group:c285e5eb-8e9a-11ee-ad7d-0442
+ 1acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:0f9acddc868fbe213e89ea692b131ff5@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261130T183000
+DTEND;TZID=Asia/Yekaterinburg:20261130T194000
+SUMMARY:Административное право (Аудиторные 
+ занятия)
+LOCATION:ауд. 1\, Новый Уренгой
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ЮЗ-268\, ЮЗ-268а\nПара: 7 пара\nДополните
+ льно: Устинова Г.И.\nURALCAMPUS_SYNC_ID:0f9acddc868fbe213e8
+ 9ea692b131ff5\nURALCAMPUS_SOURCE:preco:group:c285e5eb-8e9a-11ee-ad7d-0442
+ 1acb877d
+END:VEVENT
 END:VCALENDAR
