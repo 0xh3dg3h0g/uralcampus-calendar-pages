@@ -18,76 +18,149 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f99a7d1c4d98c2674426304833f6e33d@uralcampus-calendar-pages
+UID:b748205308042de377e05d9431885355@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261126T083000
-DTEND;TZID=Asia/Yekaterinburg:20261126T100000
-SUMMARY:Математика (Аудиторные занятия)
-LOCATION:ауд. 9\, Анапа
+DTSTART;TZID=Asia/Yekaterinburg:20261201T083000
+DTEND;TZID=Asia/Yekaterinburg:20261201T100000
+SUMMARY:Физика (Аудиторные занятия)
+LOCATION:ауд. 11\, Анапа
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
  уппа: ОЛ-150ю\nПара: 1 пара\nДополнительно: 
- Носенко И.М.\nURALCAMPUS_SYNC_ID:f99a7d1c4d98c2674426304833f6e33
+ Кокшаров А.Е.\nURALCAMPUS_SYNC_ID:b748205308042de377e05d9431885
+ 355\nURALCAMPUS_SOURCE:preco:group:4ecceb06-a5db-11f1-ad9c-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:4806d234e878b8d6bd8bf742e16dfae5@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261201T101000
+DTEND;TZID=Asia/Yekaterinburg:20261201T114000
+SUMMARY:Обществознание (Аудиторные занятия)
+LOCATION:ауд. 11\, Анапа
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ОЛ-150ю\nПара: 2 пара\nДополнительно: 
+ Курда Е.С.\nURALCAMPUS_SYNC_ID:4806d234e878b8d6bd8bf742e16dfae5\nU
+ RALCAMPUS_SOURCE:preco:group:4ecceb06-a5db-11f1-ad9c-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:c7c7fca525238dbbd9ba84f03e7c8699@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261201T120000
+DTEND;TZID=Asia/Yekaterinburg:20261201T133000
+SUMMARY:Математика (Аудиторные занятия)
+LOCATION:ауд. 11\, Анапа
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ОЛ-150ю\nПара: 3 пара\nДополнительно: 
+ Носенко И.М.\nURALCAMPUS_SYNC_ID:c7c7fca525238dbbd9ba84f03e7c869
+ 9\nURALCAMPUS_SOURCE:preco:group:4ecceb06-a5db-11f1-ad9c-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:23eb6599084d20ef3780b6e426f28ded@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261202T083000
+DTEND;TZID=Asia/Yekaterinburg:20261202T100000
+SUMMARY:Информатика (Аудиторные занятия)
+LOCATION:ауд. 11\, Анапа
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ОЛ-150ю\nПара: 1 пара\nДополнительно: 
+ Носенко И.М.\nURALCAMPUS_SYNC_ID:23eb6599084d20ef3780b6e426f28de
  d\nURALCAMPUS_SOURCE:preco:group:4ecceb06-a5db-11f1-ad9c-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:b658071a519292ab04a532971b78626a@uralcampus-calendar-pages
+UID:7fdcb44d002127179382f2cfe0e5a76c@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261126T101000
-DTEND;TZID=Asia/Yekaterinburg:20261126T114000
-SUMMARY:Иностранный язык (Аудиторные заняти
- я)
-LOCATION:ауд. 9\, Анапа
+DTSTART;TZID=Asia/Yekaterinburg:20261202T101000
+DTEND;TZID=Asia/Yekaterinburg:20261202T114000
+SUMMARY:Литература (Аудиторные занятия)
+LOCATION:ауд. 11\, Анапа
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
  уппа: ОЛ-150ю\nПара: 2 пара\nДополнительно: 
- Дегтярева Д.О.\nURALCAMPUS_SYNC_ID:b658071a519292ab04a532971b7
- 8626a\nURALCAMPUS_SOURCE:preco:group:4ecceb06-a5db-11f1-ad9c-04421acb877d
+ Буланова С.А.\nURALCAMPUS_SYNC_ID:7fdcb44d002127179382f2cfe0e5a
+ 76c\nURALCAMPUS_SOURCE:preco:group:4ecceb06-a5db-11f1-ad9c-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:11a22ca94c00f9cb6df06087531e3904@uralcampus-calendar-pages
+UID:03df58ade414a8f6aadce8e191fe9493@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261126T120000
-DTEND;TZID=Asia/Yekaterinburg:20261126T133000
-SUMMARY:Литература (Аудиторные занятия)
-LOCATION:ауд. 9\, Анапа
+DTSTART;TZID=Asia/Yekaterinburg:20261202T120000
+DTEND;TZID=Asia/Yekaterinburg:20261202T133000
+SUMMARY:Введение в специальность (Аудиторны
+ е занятия)
+LOCATION:ауд. 12\, Анапа
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
  уппа: ОЛ-150ю\nПара: 3 пара\nДополнительно: 
- Буланова С.А.\nURALCAMPUS_SYNC_ID:11a22ca94c00f9cb6df06087531e3
- 904\nURALCAMPUS_SOURCE:preco:group:4ecceb06-a5db-11f1-ad9c-04421acb877d
+ Кокшаров А.Е.\nURALCAMPUS_SYNC_ID:03df58ade414a8f6aadce8e191fe9
+ 493\nURALCAMPUS_SOURCE:preco:group:4ecceb06-a5db-11f1-ad9c-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:284c75198d2b38bc11a157dd4d619090@uralcampus-calendar-pages
+UID:40bb613d571b8377745275fce50c8e6b@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261127T083000
-DTEND;TZID=Asia/Yekaterinburg:20261127T100000
-SUMMARY:Русский язык (Аудиторные занятия)
-LOCATION:ауд. 9\, Анапа
+DTSTART;TZID=Asia/Yekaterinburg:20261203T083000
+DTEND;TZID=Asia/Yekaterinburg:20261203T100000
+SUMMARY:Информатика (Аудиторные занятия)
+LOCATION:ауд. 11\, Анапа
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
  уппа: ОЛ-150ю\nПара: 1 пара\nДополнительно: 
- Буланова С.А.\nURALCAMPUS_SYNC_ID:284c75198d2b38bc11a157dd4d619
- 090\nURALCAMPUS_SOURCE:preco:group:4ecceb06-a5db-11f1-ad9c-04421acb877d
+ Носенко И.М.\nURALCAMPUS_SYNC_ID:40bb613d571b8377745275fce50c8e6
+ b\nURALCAMPUS_SOURCE:preco:group:4ecceb06-a5db-11f1-ad9c-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:f2f7319b116223cf38340a79eaa3d2e2@uralcampus-calendar-pages
+UID:bda2883acbd6e108ce19858b60dcb47d@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261127T101000
-DTEND;TZID=Asia/Yekaterinburg:20261127T114000
-SUMMARY:Обществознание (Аудиторные занятия)
-LOCATION:ауд. 9\, Анапа
+DTSTART;TZID=Asia/Yekaterinburg:20261203T101000
+DTEND;TZID=Asia/Yekaterinburg:20261203T114000
+SUMMARY:Иностранный язык (Аудиторные заняти
+ я)
+LOCATION:ауд. 11\, Анапа
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
  уппа: ОЛ-150ю\nПара: 2 пара\nДополнительно: 
- Курда Е.С.\nURALCAMPUS_SYNC_ID:f2f7319b116223cf38340a79eaa3d2e2\nU
+ Дегтярева Д.О.\nURALCAMPUS_SYNC_ID:bda2883acbd6e108ce19858b60d
+ cb47d\nURALCAMPUS_SOURCE:preco:group:4ecceb06-a5db-11f1-ad9c-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:843646ce252a094e2c73b597f16b3c5b@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261203T120000
+DTEND;TZID=Asia/Yekaterinburg:20261203T133000
+SUMMARY:Литература (Аудиторные занятия)
+LOCATION:ауд. 11\, Анапа
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ОЛ-150ю\nПара: 3 пара\nДополнительно: 
+ Буланова С.А.\nURALCAMPUS_SYNC_ID:843646ce252a094e2c73b597f16b3
+ c5b\nURALCAMPUS_SOURCE:preco:group:4ecceb06-a5db-11f1-ad9c-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:1ed7e2a30c01e85563776899211acdaa@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261204T083000
+DTEND;TZID=Asia/Yekaterinburg:20261204T100000
+SUMMARY:Литература (Аудиторные занятия)
+LOCATION:ауд. 11\, Анапа
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ОЛ-150ю\nПара: 1 пара\nДополнительно: 
+ Буланова С.А.\nURALCAMPUS_SYNC_ID:1ed7e2a30c01e85563776899211ac
+ daa\nURALCAMPUS_SOURCE:preco:group:4ecceb06-a5db-11f1-ad9c-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:719e88c63bed9143c25378cdc1f1b3fe@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261204T101000
+DTEND;TZID=Asia/Yekaterinburg:20261204T114000
+SUMMARY:История (Аудиторные занятия)
+LOCATION:ауд. 11\, Анапа
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ОЛ-150ю\nПара: 2 пара\nДополнительно: 
+ Курда Е.С.\nURALCAMPUS_SYNC_ID:719e88c63bed9143c25378cdc1f1b3fe\nU
  RALCAMPUS_SOURCE:preco:group:4ecceb06-a5db-11f1-ad9c-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:5844edcdf00855bd5ee1289119713e66@uralcampus-calendar-pages
+UID:1fa45d66157399d34cef10e47e8ac719@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261127T120000
-DTEND;TZID=Asia/Yekaterinburg:20261127T133000
-SUMMARY:История (Аудиторные занятия)
-LOCATION:ауд. 9\, Анапа
+DTSTART;TZID=Asia/Yekaterinburg:20261204T120000
+DTEND;TZID=Asia/Yekaterinburg:20261204T133000
+SUMMARY:Химия (Аудиторные занятия)
+LOCATION:ауд. 11\, Анапа
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
  уппа: ОЛ-150ю\nПара: 3 пара\nДополнительно: 
- Курда Е.С.\nURALCAMPUS_SYNC_ID:5844edcdf00855bd5ee1289119713e66\nU
- RALCAMPUS_SOURCE:preco:group:4ecceb06-a5db-11f1-ad9c-04421acb877d
+ Яковлева О.Г.\nURALCAMPUS_SYNC_ID:1fa45d66157399d34cef10e47e8ac
+ 719\nURALCAMPUS_SOURCE:preco:group:4ecceb06-a5db-11f1-ad9c-04421acb877d
 END:VEVENT
 END:VCALENDAR
