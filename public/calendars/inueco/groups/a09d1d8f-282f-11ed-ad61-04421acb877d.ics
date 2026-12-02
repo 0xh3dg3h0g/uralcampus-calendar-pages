@@ -17,4 +17,32 @@ TZNAME:+05
 DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:914a0ba0a69fd3b0d89d6e7568c022cc@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261203T171000
+DTEND;TZID=Asia/Yekaterinburg:20261203T182000
+SUMMARY:Инженерные системы зданий и сооруже
+ ний (Практика)
+LOCATION:ауд. 0
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: СЗ-301/13А\nПара: 6 пара\nДополнит
+ ельно: Ездина А.А.\nURALCAMPUS_SYNC_ID:914a0ba0a69fd3b0d89d6
+ e7568c022cc\nURALCAMPUS_SOURCE:inueco:group:a09d1d8f-282f-11ed-ad61-04421
+ acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:009dd01a900757424b0d1da7f96feea2@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261203T183000
+DTEND;TZID=Asia/Yekaterinburg:20261203T194000
+SUMMARY:Инженерные системы зданий и сооруже
+ ний (Практика)
+LOCATION:ауд. 0
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: СЗ-301/13А\nПара: 7 пара\nДополнит
+ ельно: Ездина А.А.\nURALCAMPUS_SYNC_ID:009dd01a900757424b0d1
+ da7f96feea2\nURALCAMPUS_SOURCE:inueco:group:a09d1d8f-282f-11ed-ad61-04421
+ acb877d
+END:VEVENT
 END:VCALENDAR
