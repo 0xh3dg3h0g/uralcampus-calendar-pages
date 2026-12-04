@@ -19,29 +19,81 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4e9b570bfe449170a4e3a794c8702a52@uralcampus-calendar-pages
+UID:5229849cc680fff99289ae52e96f7286@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261203T101000
-DTEND;TZID=Asia/Yekaterinburg:20261203T114000
-SUMMARY:Уголовное право (Практика)
-LOCATION:ауд. 317\, Комсомольский проспект 113А
+DTSTART;TZID=Asia/Yekaterinburg:20261208T135000
+DTEND;TZID=Asia/Yekaterinburg:20261208T152000
+SUMMARY:Уголовное право (Лекция)
+LOCATION:ауд. 311\, Комсомольский проспект 113А
 DESCRIPTION:Источник: Урал Кампус (Университе
  т)\nПреподаватель: Ефименко Евгения Нико
- лаевна\nПара: 2 пара\nДополнительно: Ю-201\nU
- RALCAMPUS_SYNC_ID:4e9b570bfe449170a4e3a794c8702a52\nURALCAMPUS_SOURCE:inu
+ лаевна\nПара: 4 пара\nДополнительно: СПДЗ-
+ 201\nURALCAMPUS_SYNC_ID:5229849cc680fff99289ae52e96f7286\nURALCAMPUS_SOUR
+ CE:inueco:teacher:8f0de787-22a5-11ed-9504-001e679d7828
+END:VEVENT
+BEGIN:VEVENT
+UID:8094cba63c9f0d752cf60aacd5039b4a@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261208T153000
+DTEND;TZID=Asia/Yekaterinburg:20261208T170000
+SUMMARY:Уголовное право (Лекция)
+LOCATION:ауд. 311\, Комсомольский проспект 113А
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nПреподаватель: Ефименко Евгения Нико
+ лаевна\nПара: 5 пара\nДополнительно: СПДЗ-
+ 201\nURALCAMPUS_SYNC_ID:8094cba63c9f0d752cf60aacd5039b4a\nURALCAMPUS_SOUR
+ CE:inueco:teacher:8f0de787-22a5-11ed-9504-001e679d7828
+END:VEVENT
+BEGIN:VEVENT
+UID:ed2b34beaa4771d457655b5a918be7a0@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261209T135000
+DTEND;TZID=Asia/Yekaterinburg:20261209T152000
+SUMMARY:Криминология (Зачет)
+LOCATION:ауд. 318\, Комсомольский проспект 113А
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nПреподаватель: Ефименко Евгения Нико
+ лаевна\nПара: 4 пара\nДополнительно: Ю-301\nU
+ RALCAMPUS_SYNC_ID:ed2b34beaa4771d457655b5a918be7a0\nURALCAMPUS_SOURCE:inu
  eco:teacher:8f0de787-22a5-11ed-9504-001e679d7828
 END:VEVENT
 BEGIN:VEVENT
-UID:f74d63ae730908ac98d38f64ef64e1d5@uralcampus-calendar-pages
+UID:d96b04d9006ec241fcb55a4a9f512f18@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261203T120000
-DTEND;TZID=Asia/Yekaterinburg:20261203T133000
+DTSTART;TZID=Asia/Yekaterinburg:20261210T083000
+DTEND;TZID=Asia/Yekaterinburg:20261210T100000
+SUMMARY:Уголовное право (Зачет с оценкой)
+LOCATION:ауд. 317\, Комсомольский проспект 113А
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nПреподаватель: Ефименко Евгения Нико
+ лаевна\nПара: 1 пара\nДополнительно: Ю-201\nU
+ RALCAMPUS_SYNC_ID:d96b04d9006ec241fcb55a4a9f512f18\nURALCAMPUS_SOURCE:inu
+ eco:teacher:8f0de787-22a5-11ed-9504-001e679d7828
+END:VEVENT
+BEGIN:VEVENT
+UID:11335978b20372f41795dde27e642bad@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261210T101000
+DTEND;TZID=Asia/Yekaterinburg:20261210T114000
 SUMMARY:Уголовное право (Практика)
 LOCATION:ауд. 317\, Комсомольский проспект 113А
 DESCRIPTION:Источник: Урал Кампус (Университе
  т)\nПреподаватель: Ефименко Евгения Нико
- лаевна\nПара: 3 пара\nДополнительно: Ю-201\nU
- RALCAMPUS_SYNC_ID:f74d63ae730908ac98d38f64ef64e1d5\nURALCAMPUS_SOURCE:inu
- eco:teacher:8f0de787-22a5-11ed-9504-001e679d7828
+ лаевна\nПара: 2 пара\nДополнительно: СПДЗ-
+ 201\nURALCAMPUS_SYNC_ID:11335978b20372f41795dde27e642bad\nURALCAMPUS_SOUR
+ CE:inueco:teacher:8f0de787-22a5-11ed-9504-001e679d7828
+END:VEVENT
+BEGIN:VEVENT
+UID:c28e197c5fa0e99f0c599ffa1139c67a@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261210T120000
+DTEND;TZID=Asia/Yekaterinburg:20261210T133000
+SUMMARY:Уголовное право (Практика)
+LOCATION:ауд. 317\, Комсомольский проспект 113А
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nПреподаватель: Ефименко Евгения Нико
+ лаевна\nПара: 3 пара\nДополнительно: СПДЗ-
+ 201\nURALCAMPUS_SYNC_ID:c28e197c5fa0e99f0c599ffa1139c67a\nURALCAMPUS_SOUR
+ CE:inueco:teacher:8f0de787-22a5-11ed-9504-001e679d7828
 END:VEVENT
 END:VCALENDAR

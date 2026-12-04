@@ -19,16 +19,29 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b2bfd82129fcddb1850896ae913caa57@uralcampus-calendar-pages
+UID:7a1872b181d79a471a5a9970d676056a@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261201T120000
-DTEND;TZID=Asia/Yekaterinburg:20261201T133000
+DTSTART;TZID=Asia/Yekaterinburg:20261208T120000
+DTEND;TZID=Asia/Yekaterinburg:20261208T133000
 SUMMARY:Испанский язык (Аудиторные занятия)
 LOCATION:ауд. 222\, Комсомольский проспект 115
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nПр
  еподаватель: Нэри Эстрада Франсиско Дан
  иэль\nПара: 3 пара\nДополнительно: НК-356к\, 
- НК-356Ак\nURALCAMPUS_SYNC_ID:b2bfd82129fcddb1850896ae913caa57\nURALCA
+ НК-356Ак\nURALCAMPUS_SYNC_ID:7a1872b181d79a471a5a9970d676056a\nURALCA
+ MPUS_SOURCE:preco:teacher:75debff0-6383-11ef-ad90-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:9fefd803bd48b214517aa56da3a13459@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261215T120000
+DTEND;TZID=Asia/Yekaterinburg:20261215T133000
+SUMMARY:Испанский язык (Аудиторные занятия)
+LOCATION:ауд. 222\, Комсомольский проспект 115
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nПр
+ еподаватель: Нэри Эстрада Франсиско Дан
+ иэль\nПара: 3 пара\nДополнительно: НК-356к\, 
+ НК-356Ак\nURALCAMPUS_SYNC_ID:9fefd803bd48b214517aa56da3a13459\nURALCA
  MPUS_SOURCE:preco:teacher:75debff0-6383-11ef-ad90-04421acb877d
 END:VEVENT
 END:VCALENDAR

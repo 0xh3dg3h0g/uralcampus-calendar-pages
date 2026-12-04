@@ -18,4 +18,30 @@ TZNAME:+05
 DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:122eabbe94198fac0371921466b2921f@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261211T101000
+DTEND;TZID=Asia/Yekaterinburg:20261211T114000
+SUMMARY:Продвижение спецпроекта (Лекция)
+LOCATION:ауд. 211\, Кожзаводская 1
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nПреподаватель: Баннов Кирил Юрьевич\n
+ Пара: 2 пара\nДополнительно: Д-405\nURALCAMPUS_SYNC
+ _ID:122eabbe94198fac0371921466b2921f\nURALCAMPUS_SOURCE:inueco:teacher:e1
+ d4e668-bc3d-11ee-ad7f-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:3937873dcd1734c66bb35d31d51fdaeb@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261211T120000
+DTEND;TZID=Asia/Yekaterinburg:20261211T133000
+SUMMARY:Продвижение спецпроекта (Лекция)
+LOCATION:ауд. 211\, Кожзаводская 1
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nПреподаватель: Баннов Кирил Юрьевич\n
+ Пара: 3 пара\nДополнительно: Д-405\nURALCAMPUS_SYNC
+ _ID:3937873dcd1734c66bb35d31d51fdaeb\nURALCAMPUS_SOURCE:inueco:teacher:e1
+ d4e668-bc3d-11ee-ad7f-04421acb877d
+END:VEVENT
 END:VCALENDAR
