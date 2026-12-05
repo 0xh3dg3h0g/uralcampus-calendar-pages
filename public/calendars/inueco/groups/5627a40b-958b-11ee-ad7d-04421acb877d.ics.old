@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//uralcampus-calendar-pages//Schedule//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Архив: Группа: ЮЗу-301/13
+X-WR-TIMEZONE:Asia/Yekaterinburg
+BEGIN:VTIMEZONE
+TZID:Asia/Yekaterinburg
+X-LIC-LOCATION:Asia/Yekaterinburg
+BEGIN:STANDARD
+TZOFFSETFROM:+0500
+TZOFFSETTO:+0500
+TZNAME:+05
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1730b5615e9a27e40fd21bf0b62a5d0f@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261204T153000
+DTEND;TZID=Asia/Yekaterinburg:20261204T170000
+SUMMARY:Налоговое право (Лекция)
+LOCATION:ауд. 0
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: ЮЗу-301/13\nПара: 5 пара\nДополнит
+ ельно: Фабрика Т. А.\nURALCAMPUS_SYNC_ID:1730b5615e9a27e40f
+ d21bf0b62a5d0f\nURALCAMPUS_SOURCE:inueco:group:5627a40b-958b-11ee-ad7d-04
+ 421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:41f2d8ddd36a2b442542670726ede756@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261204T183000
+DTEND;TZID=Asia/Yekaterinburg:20261204T194000
+SUMMARY:Налоговое право (Практика)
+LOCATION:ауд. 0
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: ЮЗу-301/13\nПара: 7 пара\nДополнит
+ ельно: Фабрика Т. А.\nURALCAMPUS_SYNC_ID:41f2d8ddd36a2b4425
+ 42670726ede756\nURALCAMPUS_SOURCE:inueco:group:5627a40b-958b-11ee-ad7d-04
+ 421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:b6cfdcd217e3f63eb5387f6b6402aed4@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261204T135000
+DTEND;TZID=Asia/Yekaterinburg:20261204T152000
+SUMMARY:Налоговое право (Лекция)
+LOCATION:ауд. 0
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: ЮЗу-301/13\nПара: 4 пара\nДополнит
+ ельно: Фабрика Т. А.\nURALCAMPUS_SYNC_ID:b6cfdcd217e3f63eb5
+ 387f6b6402aed4\nURALCAMPUS_SOURCE:inueco:group:5627a40b-958b-11ee-ad7d-04
+ 421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:e0e4174f12d4178485725adc52e3e542@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261204T171000
+DTEND;TZID=Asia/Yekaterinburg:20261204T182000
+SUMMARY:Налоговое право (Практика)
+LOCATION:ауд. 0
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: ЮЗу-301/13\nПара: 6 пара\nДополнит
+ ельно: Фабрика Т. А.\nURALCAMPUS_SYNC_ID:e0e4174f12d4178485
+ 725adc52e3e542\nURALCAMPUS_SOURCE:inueco:group:5627a40b-958b-11ee-ad7d-04
+ 421acb877d
+END:VEVENT
+END:VCALENDAR

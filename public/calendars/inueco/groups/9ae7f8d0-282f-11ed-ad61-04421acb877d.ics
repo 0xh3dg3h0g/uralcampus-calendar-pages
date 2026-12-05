@@ -18,33 +18,6 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0f4127b5e275e262a0befcbd1b607aaa@uralcampus-calendar-pages
-DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261204T120000
-DTEND;TZID=Asia/Yekaterinburg:20261204T133000
-SUMMARY:Основы российской государственност
- и (Практика)
-LOCATION:ауд. 322\, Комсомольский проспект 113А
-DESCRIPTION:Источник: Урал Кампус (Университе
- т)\nГруппа: ГМУ-102\nПара: 3 пара\nДополнител
- ьно: Кравченко Е.В.\nURALCAMPUS_SYNC_ID:0f4127b5e275e262a0b
- efcbd1b607aaa\nURALCAMPUS_SOURCE:inueco:group:9ae7f8d0-282f-11ed-ad61-044
- 21acb877d
-END:VEVENT
-BEGIN:VEVENT
-UID:c47399a33774d722fca8e11fc9b63d98@uralcampus-calendar-pages
-DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261204T135000
-DTEND;TZID=Asia/Yekaterinburg:20261204T152000
-SUMMARY:История России (Лекция)
-LOCATION:ауд. 322\, Комсомольский проспект 113А
-DESCRIPTION:Источник: Урал Кампус (Университе
- т)\nГруппа: ГМУ-102\nПара: 4 пара\nДополнител
- ьно: Кравченко Е.В.\nURALCAMPUS_SYNC_ID:c47399a33774d722fca
- 8e11fc9b63d98\nURALCAMPUS_SOURCE:inueco:group:9ae7f8d0-282f-11ed-ad61-044
- 21acb877d
-END:VEVENT
-BEGIN:VEVENT
 UID:c794b35582d9d06c019685f3d7032db5@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261205T134000
@@ -112,16 +85,16 @@ DESCRIPTION:Источник: Урал Кампус (Университе
  421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:7bc75740526ff097f665f6263c9b42b2@uralcampus-calendar-pages
+UID:9904ce34b3050b4ab219efc98489483c@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261207T101000
 DTEND;TZID=Asia/Yekaterinburg:20261207T114000
 SUMMARY:Конституционное право (Практика)
-LOCATION:ауд. 312\, Комсомольский проспект 113А
+LOCATION:ауд. 322\, Комсомольский проспект 113А
 DESCRIPTION:Источник: Урал Кампус (Университе
  т)\nГруппа: ГМУ-102\nПара: 2 пара\nДополнител
- ьно: Неровная Н.Н.\nURALCAMPUS_SYNC_ID:7bc75740526ff097f665f
- 6263c9b42b2\nURALCAMPUS_SOURCE:inueco:group:9ae7f8d0-282f-11ed-ad61-04421
+ ьно: Неровная Н.Н.\nURALCAMPUS_SYNC_ID:9904ce34b3050b4ab219e
+ fc98489483c\nURALCAMPUS_SOURCE:inueco:group:9ae7f8d0-282f-11ed-ad61-04421
  acb877d
 END:VEVENT
 BEGIN:VEVENT
@@ -260,20 +233,6 @@ DESCRIPTION:Источник: Урал Кампус (Университе
  21acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:c0b78ef334b6a349aa60eff006b2dbfe@uralcampus-calendar-pages
-DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261211T120000
-DTEND;TZID=Asia/Yekaterinburg:20261211T133000
-SUMMARY:Основы российской государственност
- и (Практика)
-LOCATION:ауд. 321\, Комсомольский проспект 113А
-DESCRIPTION:Источник: Урал Кампус (Университе
- т)\nГруппа: ГМУ-102\nПара: 3 пара\nДополнител
- ьно: Кравченко Е.В.\nURALCAMPUS_SYNC_ID:c0b78ef334b6a349aa6
- 0eff006b2dbfe\nURALCAMPUS_SOURCE:inueco:group:9ae7f8d0-282f-11ed-ad61-044
- 21acb877d
-END:VEVENT
-BEGIN:VEVENT
 UID:44f1575a4a9ccd5752084ab7b916cf19@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261211T135000
@@ -284,6 +243,20 @@ DESCRIPTION:Источник: Урал Кампус (Университе
  т)\nГруппа: ГМУ-102\nПара: 4 пара\nДополнител
  ьно: Кравченко Е.В.\nURALCAMPUS_SYNC_ID:44f1575a4a9ccd57520
  84ab7b916cf19\nURALCAMPUS_SOURCE:inueco:group:9ae7f8d0-282f-11ed-ad61-044
+ 21acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:b1c56de49961c18c5e79d7e341679ab8@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261211T153000
+DTEND;TZID=Asia/Yekaterinburg:20261211T170000
+SUMMARY:Основы российской государственност
+ и (Практика)
+LOCATION:ауд. 321\, Комсомольский проспект 113А
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: ГМУ-102\nПара: 5 пара\nДополнител
+ ьно: Кравченко Е.В.\nURALCAMPUS_SYNC_ID:b1c56de49961c18c5e7
+ 9d7e341679ab8\nURALCAMPUS_SOURCE:inueco:group:9ae7f8d0-282f-11ed-ad61-044
  21acb877d
 END:VEVENT
 END:VCALENDAR
