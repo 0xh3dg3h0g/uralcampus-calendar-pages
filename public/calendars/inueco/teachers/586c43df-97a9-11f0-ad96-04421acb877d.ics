@@ -18,4 +18,18 @@ TZNAME:+05
 DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:03c4b18ee33899b9b5d60a7754c893eb@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261208T135000
+DTEND;TZID=Asia/Yekaterinburg:20261208T152000
+SUMMARY:Начертательная геометрия для архит
+ ектора (Зачет)
+LOCATION:ауд. 211\, Кожзаводская 1
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nПреподаватель: Сомова Наталья Михайл
+ овна\nПара: 4 пара\nДополнительно: А-210\nURALC
+ AMPUS_SYNC_ID:03c4b18ee33899b9b5d60a7754c893eb\nURALCAMPUS_SOURCE:inueco:
+ teacher:586c43df-97a9-11f0-ad96-04421acb877d
+END:VEVENT
 END:VCALENDAR

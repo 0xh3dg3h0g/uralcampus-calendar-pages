@@ -19,31 +19,73 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:388957b64814206308bb319eed1f91fd@uralcampus-calendar-pages
+UID:01888289f77a294b6a1762a68d863454@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261119T153000
-DTEND;TZID=Asia/Yekaterinburg:20261119T170000
+DTSTART;TZID=Asia/Yekaterinburg:20261209T153000
+DTEND;TZID=Asia/Yekaterinburg:20261209T170000
 SUMMARY:Теория информационных процессов и с
- истем (Практика)
-LOCATION:ауд. 216\, Комсомольский проспект 113А
+ истем (Лекция)
+LOCATION:ауд. 217\, Комсомольский проспект 113А
 DESCRIPTION:Источник: Урал Кампус (Университе
  т)\nПреподаватель: Новикова Дарья Анатол
- ьевна\nПара: 5 пара\nДополнительно: И-207\nURA
- LCAMPUS_SYNC_ID:388957b64814206308bb319eed1f91fd\nURALCAMPUS_SOURCE:inuec
+ ьевна\nПара: 5 пара\nДополнительно: ИЗ-201\nU
+ RALCAMPUS_SYNC_ID:01888289f77a294b6a1762a68d863454\nURALCAMPUS_SOURCE:inu
+ eco:teacher:69c7c453-c294-11ef-ad92-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:eb34fbd7eb562d673380e9ef22109733@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261210T083000
+DTEND;TZID=Asia/Yekaterinburg:20261210T100000
+SUMMARY:Теория информационных процессов и с
+ истем (Практика)
+LOCATION:ауд. 217\, Комсомольский проспект 113А
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nПреподаватель: Новикова Дарья Анатол
+ ьевна\nПара: 1 пара\nДополнительно: И-207\nURA
+ LCAMPUS_SYNC_ID:eb34fbd7eb562d673380e9ef22109733\nURALCAMPUS_SOURCE:inuec
  o:teacher:69c7c453-c294-11ef-ad92-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:cc6fb22f4e06ff96b740266fe67fdbf6@uralcampus-calendar-pages
+UID:845173d33f4c927538d5d25f918ad0f7@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261119T171000
-DTEND;TZID=Asia/Yekaterinburg:20261119T182000
+DTSTART;TZID=Asia/Yekaterinburg:20261210T101000
+DTEND;TZID=Asia/Yekaterinburg:20261210T114000
 SUMMARY:Теория информационных процессов и с
- истем (Практика)
-LOCATION:ауд. 216\, Комсомольский проспект 113А
+ истем (Зачет)
+LOCATION:ауд. 217\, Комсомольский проспект 113А
 DESCRIPTION:Источник: Урал Кампус (Университе
  т)\nПреподаватель: Новикова Дарья Анатол
- ьевна\nПара: 6 пара\nДополнительно: И-207\nURA
- LCAMPUS_SYNC_ID:cc6fb22f4e06ff96b740266fe67fdbf6\nURALCAMPUS_SOURCE:inuec
+ ьевна\nПара: 2 пара\nДополнительно: И-207\nURA
+ LCAMPUS_SYNC_ID:845173d33f4c927538d5d25f918ad0f7\nURALCAMPUS_SOURCE:inuec
  o:teacher:69c7c453-c294-11ef-ad92-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:93383d302534ac0a4dc4f6ad40047ccc@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261211T135000
+DTEND;TZID=Asia/Yekaterinburg:20261211T152000
+SUMMARY:Теория информационных процессов и с
+ истем (Практика)
+LOCATION:ауд. 217\, Комсомольский проспект 113А
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nПреподаватель: Новикова Дарья Анатол
+ ьевна\nПара: 4 пара\nДополнительно: ИЗу-301\
+ nURALCAMPUS_SYNC_ID:93383d302534ac0a4dc4f6ad40047ccc\nURALCAMPUS_SOURCE:i
+ nueco:teacher:69c7c453-c294-11ef-ad92-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:11c0632d17307e63cadd0f9343defd7d@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261211T153000
+DTEND;TZID=Asia/Yekaterinburg:20261211T170000
+SUMMARY:Теория информационных процессов и с
+ истем (Экзамен)
+LOCATION:ауд. 217\, Комсомольский проспект 113А
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nПреподаватель: Новикова Дарья Анатол
+ ьевна\nПара: 5 пара\nДополнительно: ИЗу-301\
+ nURALCAMPUS_SYNC_ID:11c0632d17307e63cadd0f9343defd7d\nURALCAMPUS_SOURCE:i
+ nueco:teacher:69c7c453-c294-11ef-ad92-04421acb877d
 END:VEVENT
 END:VCALENDAR

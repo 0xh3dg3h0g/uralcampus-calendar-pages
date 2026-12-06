@@ -17,4 +17,32 @@ TZNAME:+05
 DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:ff05b17f2d51c57c4c5ec3353ae934b5@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261207T183000
+DTEND;TZID=Asia/Yekaterinburg:20261207T194000
+SUMMARY:Управленческие решения в профессио
+ нальной деятельности (Зачет)
+LOCATION:ауд. 418\, Комсомольский проспект 113А
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: ЭЛЗ-501/07б\nПара: 7 пара\nДополни
+ тельно: Терещук Н.И.\nURALCAMPUS_SYNC_ID:ff05b17f2d51c57c4
+ c5ec3353ae934b5\nURALCAMPUS_SOURCE:inueco:group:1b589eba-bb37-11ee-ad7f-0
+ 4421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:26eca5e0501d571f1e102e8e9a0c718d@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261208T120000
+DTEND;TZID=Asia/Yekaterinburg:20261208T133000
+SUMMARY:Бизнес-планирование в  электроэнерг
+ етике (Экзамен)
+LOCATION:ауд. 110
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: ЭЛЗ-501/07б\nПара: 3 пара\nДополни
+ тельно: Сергеичева И. А.\nURALCAMPUS_SYNC_ID:26eca5e050
+ 1d571f1e102e8e9a0c718d\nURALCAMPUS_SOURCE:inueco:group:1b589eba-bb37-11ee
+ -ad7f-04421acb877d
+END:VEVENT
 END:VCALENDAR
