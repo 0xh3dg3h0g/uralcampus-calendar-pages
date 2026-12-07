@@ -18,151 +18,739 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a05ee9c1908f10d58a6c098fae743295@uralcampus-calendar-pages
+UID:0a11b9dffebe9d968e0c02338b5668c7@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261118T090000
-DTEND;TZID=Asia/Yekaterinburg:20261118T103000
+DTSTART;TZID=Asia/Yekaterinburg:20261207T090000
+DTEND;TZID=Asia/Yekaterinburg:20261207T103000
+SUMMARY:Физика (Аудиторные занятия)
+LOCATION:ауд. 305\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 1 пара\nДополнительно: Т
+ имохин О.П.\nURALCAMPUS_SYNC_ID:0a11b9dffebe9d968e0c02338b5668c7\
+ nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:43e15ddc0587f0b63662fe98fd27ae96@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261207T105000
+DTEND;TZID=Asia/Yekaterinburg:20261207T122000
+SUMMARY:Информатика (Аудиторные занятия)
+LOCATION:ауд. 305\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 2 пара\nДополнительно: Т
+ имохин О.П.\nURALCAMPUS_SYNC_ID:43e15ddc0587f0b63662fe98fd27ae96\
+ nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:b3f072d5ec057b692e025631b25fa4a6@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261207T130000
+DTEND;TZID=Asia/Yekaterinburg:20261207T143000
+SUMMARY:Введение в специальность (Аудиторны
+ е занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 3 пара\nДополнительно: Ч
+ иркова О.И.\nURALCAMPUS_SYNC_ID:b3f072d5ec057b692e025631b25fa4a6\
+ nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:fd5cd350434375a24295b30de0e93426@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261207T145000
+DTEND;TZID=Asia/Yekaterinburg:20261207T162000
+SUMMARY:Обществознание (Аудиторные занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 4 пара\nДополнительно: Ш
+ ачин С.В.\nURALCAMPUS_SYNC_ID:fd5cd350434375a24295b30de0e93426\nURA
+ LCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:8f3a2452a802b8f3f979c0240175314d@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261208T130000
+DTEND;TZID=Asia/Yekaterinburg:20261208T143000
+SUMMARY:Биология (Аудиторные занятия)
+LOCATION:ауд. 407\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 3 пара\nДополнительно: Б
+ ортюк Л.А.\nURALCAMPUS_SYNC_ID:8f3a2452a802b8f3f979c0240175314d\nU
+ RALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:bf4a68f657ba4ca185bd1cf4ab349fdb@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261208T145000
+DTEND;TZID=Asia/Yekaterinburg:20261208T162000
+SUMMARY:История (Аудиторные занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 4 пара\nДополнительно: Ш
+ ачин С.В.\nURALCAMPUS_SYNC_ID:bf4a68f657ba4ca185bd1cf4ab349fdb\nURA
+ LCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:81f3148448849562f899edf388ba5ddf@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261208T163000
+DTEND;TZID=Asia/Yekaterinburg:20261208T180000
+SUMMARY:География (Аудиторные занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 5 пара\nДополнительно: С
+ афронова А.А.\nURALCAMPUS_SYNC_ID:81f3148448849562f899edf388ba5
+ ddf\nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:db528c295474175926032a1fa612ab01@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261209T090000
+DTEND;TZID=Asia/Yekaterinburg:20261209T103000
 SUMMARY:Русский язык (Аудиторные занятия)
 LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
  уппа: ПД-198\nПара: 1 пара\nДополнительно: Р
- ябикова Т.С.\nURALCAMPUS_SYNC_ID:a05ee9c1908f10d58a6c098fae74329
- 5\nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+ ябикова Т.С.\nURALCAMPUS_SYNC_ID:db528c295474175926032a1fa612ab0
+ 1\nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:962018caa972e24dc70da584c31e86c2@uralcampus-calendar-pages
+UID:4ec6170371e9d5e820659cfa8c08f804@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261118T105000
-DTEND;TZID=Asia/Yekaterinburg:20261118T122000
+DTSTART;TZID=Asia/Yekaterinburg:20261209T105000
+DTEND;TZID=Asia/Yekaterinburg:20261209T122000
 SUMMARY:Литература (Аудиторные занятия)
 LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
  уппа: ПД-198\nПара: 2 пара\nДополнительно: Р
- ябикова Т.С.\nURALCAMPUS_SYNC_ID:962018caa972e24dc70da584c31e86c
- 2\nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+ ябикова Т.С.\nURALCAMPUS_SYNC_ID:4ec6170371e9d5e820659cfa8c08f80
+ 4\nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:a34cb077ff1b1c12fbf8d4a709ba6801@uralcampus-calendar-pages
+UID:3140e84282c545925bc649dd44c36c54@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261118T130000
-DTEND;TZID=Asia/Yekaterinburg:20261118T143000
-SUMMARY:Литература (Аудиторные занятия)
+DTSTART;TZID=Asia/Yekaterinburg:20261209T130000
+DTEND;TZID=Asia/Yekaterinburg:20261209T143000
+SUMMARY:История (Аудиторные занятия)
 LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
- уппа: ПД-198\nПара: 3 пара\nДополнительно: Р
- ябикова Т.С.\nURALCAMPUS_SYNC_ID:a34cb077ff1b1c12fbf8d4a709ba680
- 1\nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+ уппа: ПД-198\nПара: 3 пара\nДополнительно: Ш
+ ачин С.В.\nURALCAMPUS_SYNC_ID:3140e84282c545925bc649dd44c36c54\nURA
+ LCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:7ad13200e70f4c67a97d4b00a73270bb@uralcampus-calendar-pages
+UID:8e63955cb390c058c5fc194e09265b5e@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261119T090000
-DTEND;TZID=Asia/Yekaterinburg:20261119T103000
+DTSTART;TZID=Asia/Yekaterinburg:20261210T090000
+DTEND;TZID=Asia/Yekaterinburg:20261210T103000
 SUMMARY:Обществознание (Аудиторные занятия)
 LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
  уппа: ПД-198\nПара: 1 пара\nДополнительно: Ш
- ачин С.В.\nURALCAMPUS_SYNC_ID:7ad13200e70f4c67a97d4b00a73270bb\nURA
+ ачин С.В.\nURALCAMPUS_SYNC_ID:8e63955cb390c058c5fc194e09265b5e\nURA
  LCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:e6b0cb953d1f109254cd4d81577d25e6@uralcampus-calendar-pages
+UID:ed7fb108da57ff2bbed3f87e8604a376@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261119T105000
-DTEND;TZID=Asia/Yekaterinburg:20261119T122000
+DTSTART;TZID=Asia/Yekaterinburg:20261210T105000
+DTEND;TZID=Asia/Yekaterinburg:20261210T122000
 SUMMARY:Иностранный язык (Аудиторные заняти
  я)
 LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
  уппа: ПД-198\nПара: 2 пара\nДополнительно: Е
- рина А.Н.\nURALCAMPUS_SYNC_ID:e6b0cb953d1f109254cd4d81577d25e6\nURA
+ рина А.Н.\nURALCAMPUS_SYNC_ID:ed7fb108da57ff2bbed3f87e8604a376\nURA
  LCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:e861181097d91fe0b3a4285aeb9c657f@uralcampus-calendar-pages
+UID:012d5a4568e8b8e5752514e92cc3bf6b@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261119T130000
-DTEND;TZID=Asia/Yekaterinburg:20261119T143000
-SUMMARY:История (Аудиторные занятия)
-LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
-DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
- уппа: ПД-198\nПара: 3 пара\nДополнительно: Ш
- ачин С.В.\nURALCAMPUS_SYNC_ID:e861181097d91fe0b3a4285aeb9c657f\nURA
- LCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
-END:VEVENT
-BEGIN:VEVENT
-UID:1faa8eb112814f9f4a64fd61b17865e1@uralcampus-calendar-pages
-DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261119T145000
-DTEND;TZID=Asia/Yekaterinburg:20261119T162000
+DTSTART;TZID=Asia/Yekaterinburg:20261210T130000
+DTEND;TZID=Asia/Yekaterinburg:20261210T143000
 SUMMARY:Основы безопасности и защиты Родины
   (Аудиторные занятия)
 LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
- уппа: ПД-198\nПара: 4 пара\nДополнительно: Ф
- ролов А.А.\nURALCAMPUS_SYNC_ID:1faa8eb112814f9f4a64fd61b17865e1\nU
+ уппа: ПД-198\nПара: 3 пара\nДополнительно: Ф
+ ролов А.А.\nURALCAMPUS_SYNC_ID:012d5a4568e8b8e5752514e92cc3bf6b\nU
  RALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:54121a36e693b8d5fca92f776d5b13ab@uralcampus-calendar-pages
+UID:a77b6130e20e6e8f3466a4b6cc935cd2@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261120T090000
-DTEND;TZID=Asia/Yekaterinburg:20261120T103000
+DTSTART;TZID=Asia/Yekaterinburg:20261211T090000
+DTEND;TZID=Asia/Yekaterinburg:20261211T103000
 SUMMARY:Математика (Аудиторные занятия)
 LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
  уппа: ПД-198\nПара: 1 пара\nДополнительно: Ч
- иркова О.И.\nURALCAMPUS_SYNC_ID:54121a36e693b8d5fca92f776d5b13ab\
+ иркова О.И.\nURALCAMPUS_SYNC_ID:a77b6130e20e6e8f3466a4b6cc935cd2\
  nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:b4ca55787f0603a1bb5124858f25358c@uralcampus-calendar-pages
+UID:22793332ac55858f651495796628c52a@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261120T105000
-DTEND;TZID=Asia/Yekaterinburg:20261120T122000
+DTSTART;TZID=Asia/Yekaterinburg:20261211T105000
+DTEND;TZID=Asia/Yekaterinburg:20261211T122000
 SUMMARY:Математика (Аудиторные занятия)
 LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
  уппа: ПД-198\nПара: 2 пара\nДополнительно: Ч
- иркова О.И.\nURALCAMPUS_SYNC_ID:b4ca55787f0603a1bb5124858f25358c\
+ иркова О.И.\nURALCAMPUS_SYNC_ID:22793332ac55858f651495796628c52a\
  nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:eed23d67df84a40cd980a51fb106e85f@uralcampus-calendar-pages
+UID:fad26550015af33e8255013084618c00@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261120T130000
-DTEND;TZID=Asia/Yekaterinburg:20261120T143000
+DTSTART;TZID=Asia/Yekaterinburg:20261211T130000
+DTEND;TZID=Asia/Yekaterinburg:20261211T143000
 SUMMARY:Информатика (Аудиторные занятия)
 LOCATION:ауд. 305\, Полярной-Правды 8\, Мурманск
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
  уппа: ПД-198\nПара: 3 пара\nДополнительно: Т
- имохин О.П.\nURALCAMPUS_SYNC_ID:eed23d67df84a40cd980a51fb106e85f\
+ имохин О.П.\nURALCAMPUS_SYNC_ID:fad26550015af33e8255013084618c00\
  nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:cfe18eaae49e25d39a21102ec96cdff9@uralcampus-calendar-pages
+UID:d83a05d0f95ad4d3b383a4ccfad82f8e@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261121T090000
-DTEND;TZID=Asia/Yekaterinburg:20261121T103000
+DTSTART;TZID=Asia/Yekaterinburg:20261212T090000
+DTEND;TZID=Asia/Yekaterinburg:20261212T103000
 SUMMARY:Химия (Аудиторные занятия)
 LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
  уппа: ПД-198\nПара: 1 пара\nДополнительно: Б
- ортюк Л.А.\nURALCAMPUS_SYNC_ID:cfe18eaae49e25d39a21102ec96cdff9\nU
+ ортюк Л.А.\nURALCAMPUS_SYNC_ID:d83a05d0f95ad4d3b383a4ccfad82f8e\nU
  RALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:051ed14a10152b3e8c0e209efba51e31@uralcampus-calendar-pages
+UID:e78c9a6d8e12f9baa79b7fc4367fda61@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261121T105000
-DTEND;TZID=Asia/Yekaterinburg:20261121T122000
+DTSTART;TZID=Asia/Yekaterinburg:20261212T105000
+DTEND;TZID=Asia/Yekaterinburg:20261212T122000
 SUMMARY:Физическая культура (Аудиторные зан
  ятия)
 LOCATION:ауд. Спортзал 1\, Полярной-Правды 8\, М
  урманск
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
  уппа: ПД-198\nПара: 2 пара\nДополнительно: З
- ахаров А.В.\nURALCAMPUS_SYNC_ID:051ed14a10152b3e8c0e209efba51e31\
+ ахаров А.В.\nURALCAMPUS_SYNC_ID:e78c9a6d8e12f9baa79b7fc4367fda61\
  nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:74f87dd28318bc1c3e3e56476dc9035f@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261214T090000
+DTEND;TZID=Asia/Yekaterinburg:20261214T103000
+SUMMARY:Физика (Аудиторные занятия)
+LOCATION:ауд. 305\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 1 пара\nДополнительно: Т
+ имохин О.П.\nURALCAMPUS_SYNC_ID:74f87dd28318bc1c3e3e56476dc9035f\
+ nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:7dbc56972556899514f472617859101b@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261214T105000
+DTEND;TZID=Asia/Yekaterinburg:20261214T122000
+SUMMARY:Информатика (Аудиторные занятия)
+LOCATION:ауд. 305\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 2 пара\nДополнительно: Т
+ имохин О.П.\nURALCAMPUS_SYNC_ID:7dbc56972556899514f472617859101b\
+ nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:c9e0b659363cc6bfb7f8da2e15b1c8b4@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261214T130000
+DTEND;TZID=Asia/Yekaterinburg:20261214T143000
+SUMMARY:Введение в специальность (Аудиторны
+ е занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 3 пара\nДополнительно: Ч
+ иркова О.И.\nURALCAMPUS_SYNC_ID:c9e0b659363cc6bfb7f8da2e15b1c8b4\
+ nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:9216e01f80c1aa305171c78c44604a34@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261214T145000
+DTEND;TZID=Asia/Yekaterinburg:20261214T162000
+SUMMARY:Обществознание (Аудиторные занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 4 пара\nДополнительно: Ш
+ ачин С.В.\nURALCAMPUS_SYNC_ID:9216e01f80c1aa305171c78c44604a34\nURA
+ LCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:47bc5cf5b5cc8ef5b3c6db5798372f8a@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261215T130000
+DTEND;TZID=Asia/Yekaterinburg:20261215T143000
+SUMMARY:Биология (Аудиторные занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 3 пара\nДополнительно: Б
+ ортюк Л.А.\nURALCAMPUS_SYNC_ID:47bc5cf5b5cc8ef5b3c6db5798372f8a\nU
+ RALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:e1c1ec8df123f9c8972ad4ee6e2dd759@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261215T145000
+DTEND;TZID=Asia/Yekaterinburg:20261215T162000
+SUMMARY:История (Аудиторные занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 4 пара\nДополнительно: Ш
+ ачин С.В.\nURALCAMPUS_SYNC_ID:e1c1ec8df123f9c8972ad4ee6e2dd759\nURA
+ LCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:4f05532b89bc6df091181c174c7fd7ce@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261215T163000
+DTEND;TZID=Asia/Yekaterinburg:20261215T180000
+SUMMARY:География (Аудиторные занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 5 пара\nДополнительно: С
+ афронова А.А.\nURALCAMPUS_SYNC_ID:4f05532b89bc6df091181c174c7fd
+ 7ce\nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:97496936e5684bc22331e3b176797857@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261216T090000
+DTEND;TZID=Asia/Yekaterinburg:20261216T103000
+SUMMARY:Русский язык (Аудиторные занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 1 пара\nДополнительно: Р
+ ябикова Т.С.\nURALCAMPUS_SYNC_ID:97496936e5684bc22331e3b17679785
+ 7\nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:a5738fafaaf0d7efe54225ace90b4a95@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261216T105000
+DTEND;TZID=Asia/Yekaterinburg:20261216T122000
+SUMMARY:Литература (Аудиторные занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 2 пара\nДополнительно: Р
+ ябикова Т.С.\nURALCAMPUS_SYNC_ID:a5738fafaaf0d7efe54225ace90b4a9
+ 5\nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:9c1042bdf41b31115412e5b7a5e64298@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261216T130000
+DTEND;TZID=Asia/Yekaterinburg:20261216T143000
+SUMMARY:Литература (Аудиторные занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 3 пара\nДополнительно: Р
+ ябикова Т.С.\nURALCAMPUS_SYNC_ID:9c1042bdf41b31115412e5b7a5e6429
+ 8\nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:2258a66538bc42794a6097bf10782c98@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261217T090000
+DTEND;TZID=Asia/Yekaterinburg:20261217T103000
+SUMMARY:Основы безопасности и защиты Родины
+  (Аудиторные занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 1 пара\nДополнительно: Ф
+ ролов А.А.\nURALCAMPUS_SYNC_ID:2258a66538bc42794a6097bf10782c98\nU
+ RALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:818bf2d6893939a9656796f91cde1b91@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261217T105000
+DTEND;TZID=Asia/Yekaterinburg:20261217T122000
+SUMMARY:Иностранный язык (Аудиторные заняти
+ я)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 2 пара\nДополнительно: Е
+ рина А.Н.\nURALCAMPUS_SYNC_ID:818bf2d6893939a9656796f91cde1b91\nURA
+ LCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:c4bfcfcb3d3c83dd1275baa84d2e2cc1@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261217T130000
+DTEND;TZID=Asia/Yekaterinburg:20261217T143000
+SUMMARY:Обществознание (Аудиторные занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 3 пара\nДополнительно: Ш
+ ачин С.В.\nURALCAMPUS_SYNC_ID:c4bfcfcb3d3c83dd1275baa84d2e2cc1\nURA
+ LCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:8920ba6baffd9d14d3cba0d11eead41e@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261218T090000
+DTEND;TZID=Asia/Yekaterinburg:20261218T103000
+SUMMARY:Математика (Аудиторные занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 1 пара\nДополнительно: Ч
+ иркова О.И.\nURALCAMPUS_SYNC_ID:8920ba6baffd9d14d3cba0d11eead41e\
+ nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:35db0eec6c9f960a1c4dda89268c5abb@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261218T105000
+DTEND;TZID=Asia/Yekaterinburg:20261218T122000
+SUMMARY:Математика (Аудиторные занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 2 пара\nДополнительно: Ч
+ иркова О.И.\nURALCAMPUS_SYNC_ID:35db0eec6c9f960a1c4dda89268c5abb\
+ nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:ad7472c46a477b2c11edd923a5e99eaf@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261218T130000
+DTEND;TZID=Asia/Yekaterinburg:20261218T143000
+SUMMARY:Информатика (Аудиторные занятия)
+LOCATION:ауд. 305\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 3 пара\nДополнительно: Т
+ имохин О.П.\nURALCAMPUS_SYNC_ID:ad7472c46a477b2c11edd923a5e99eaf\
+ nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:439f623e60e943a867b77fb26ef2dd57@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261219T090000
+DTEND;TZID=Asia/Yekaterinburg:20261219T103000
+SUMMARY:Химия (Аудиторные занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 1 пара\nДополнительно: Б
+ ортюк Л.А.\nURALCAMPUS_SYNC_ID:439f623e60e943a867b77fb26ef2dd57\nU
+ RALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:e254d2e3943fd40a3d037d608add0122@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261219T105000
+DTEND;TZID=Asia/Yekaterinburg:20261219T122000
+SUMMARY:Физическая культура (Аудиторные зан
+ ятия)
+LOCATION:ауд. Спортзал 1\, Полярной-Правды 8\, М
+ урманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 2 пара\nДополнительно: З
+ ахаров А.В.\nURALCAMPUS_SYNC_ID:e254d2e3943fd40a3d037d608add0122\
+ nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:5f6a5654dba487e0f768704412591835@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261221T090000
+DTEND;TZID=Asia/Yekaterinburg:20261221T103000
+SUMMARY:Информатика (Аудиторные занятия)
+LOCATION:ауд. 305\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 1 пара\nДополнительно: Т
+ имохин О.П.\nURALCAMPUS_SYNC_ID:5f6a5654dba487e0f768704412591835\
+ nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:c4ed52b47df9ce70f32a33ddad5ef9ba@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261221T105000
+DTEND;TZID=Asia/Yekaterinburg:20261221T122000
+SUMMARY:Информатика (Аудиторные занятия)
+LOCATION:ауд. 305\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 2 пара\nДополнительно: Т
+ имохин О.П.\nURALCAMPUS_SYNC_ID:c4ed52b47df9ce70f32a33ddad5ef9ba\
+ nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:75dbfa7cc9a1e2f279a6694ff66821a5@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261221T130000
+DTEND;TZID=Asia/Yekaterinburg:20261221T143000
+SUMMARY:Введение в специальность (Аудиторны
+ е занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 3 пара\nДополнительно: Ч
+ иркова О.И.\nURALCAMPUS_SYNC_ID:75dbfa7cc9a1e2f279a6694ff66821a5\
+ nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:1417eaab438055b18fe09c1b31ca1bf0@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261221T145000
+DTEND;TZID=Asia/Yekaterinburg:20261221T162000
+SUMMARY:Обществознание (Аудиторные занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 4 пара\nДополнительно: Ш
+ ачин С.В.\nURALCAMPUS_SYNC_ID:1417eaab438055b18fe09c1b31ca1bf0\nURA
+ LCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:2e9886703f64c6bfe735a06823588e74@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261222T130000
+DTEND;TZID=Asia/Yekaterinburg:20261222T143000
+SUMMARY:Биология (Аудиторные занятия)
+LOCATION:ауд. 407\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 3 пара\nДополнительно: Б
+ ортюк Л.А.\nURALCAMPUS_SYNC_ID:2e9886703f64c6bfe735a06823588e74\nU
+ RALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:628ef63639f0f022758ae8b8012197f8@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261222T145000
+DTEND;TZID=Asia/Yekaterinburg:20261222T162000
+SUMMARY:История (Аудиторные занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 4 пара\nДополнительно: Ш
+ ачин С.В.\nURALCAMPUS_SYNC_ID:628ef63639f0f022758ae8b8012197f8\nURA
+ LCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:f73b5dab0f3f1404efca05626654b04b@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261222T163000
+DTEND;TZID=Asia/Yekaterinburg:20261222T180000
+SUMMARY:География (Аудиторные занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 5 пара\nДополнительно: С
+ афронова А.А.\nURALCAMPUS_SYNC_ID:f73b5dab0f3f1404efca05626654b
+ 04b\nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:36ef517f5c57307e0d435c845e6ffee6@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261223T090000
+DTEND;TZID=Asia/Yekaterinburg:20261223T103000
+SUMMARY:Русский язык (Аудиторные занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 1 пара\nДополнительно: Р
+ ябикова Т.С.\nURALCAMPUS_SYNC_ID:36ef517f5c57307e0d435c845e6ffee
+ 6\nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:ac8e31daed40b5dbfe362d0f1408ea52@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261223T105000
+DTEND;TZID=Asia/Yekaterinburg:20261223T122000
+SUMMARY:Литература (Аудиторные занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 2 пара\nДополнительно: Р
+ ябикова Т.С.\nURALCAMPUS_SYNC_ID:ac8e31daed40b5dbfe362d0f1408ea5
+ 2\nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:18b99515b055c0b9221003d26af2540a@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261223T130000
+DTEND;TZID=Asia/Yekaterinburg:20261223T143000
+SUMMARY:Литература (Аудиторные занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 3 пара\nДополнительно: Р
+ ябикова Т.С.\nURALCAMPUS_SYNC_ID:18b99515b055c0b9221003d26af2540
+ a\nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:ae12dc5fe9e318bd3fb808df7a6132da@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261223T145000
+DTEND;TZID=Asia/Yekaterinburg:20261223T162000
+SUMMARY:Литература (Зачет)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 4 пара\nДополнительно: Р
+ ябикова Т.С.\nURALCAMPUS_SYNC_ID:ae12dc5fe9e318bd3fb808df7a6132d
+ a\nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:318975271d75d96b215b5178e9c8ab3d@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261224T090000
+DTEND;TZID=Asia/Yekaterinburg:20261224T103000
+SUMMARY:Обществознание (Аудиторные занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 1 пара\nДополнительно: Ш
+ ачин С.В.\nURALCAMPUS_SYNC_ID:318975271d75d96b215b5178e9c8ab3d\nURA
+ LCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:0737c0c5eb99aa613d205136f899fed9@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261224T105000
+DTEND;TZID=Asia/Yekaterinburg:20261224T122000
+SUMMARY:Иностранный язык (Аудиторные заняти
+ я)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 2 пара\nДополнительно: Е
+ рина А.Н.\nURALCAMPUS_SYNC_ID:0737c0c5eb99aa613d205136f899fed9\nURA
+ LCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:f1bcc8b04ab778630766283bf4a0af2a@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261224T130000
+DTEND;TZID=Asia/Yekaterinburg:20261224T143000
+SUMMARY:Основы безопасности и защиты Родины
+  (Аудиторные занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 3 пара\nДополнительно: Ф
+ ролов А.А.\nURALCAMPUS_SYNC_ID:f1bcc8b04ab778630766283bf4a0af2a\nU
+ RALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:ee5756d2a9e2c650d428c1930af76315@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T090000
+DTEND;TZID=Asia/Yekaterinburg:20261225T103000
+SUMMARY:Математика (Аудиторные занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 1 пара\nДополнительно: Ч
+ иркова О.И.\nURALCAMPUS_SYNC_ID:ee5756d2a9e2c650d428c1930af76315\
+ nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:d70bf45ba53a4571dcf8d86a645b42e2@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T105000
+DTEND;TZID=Asia/Yekaterinburg:20261225T122000
+SUMMARY:Математика (Аудиторные занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 2 пара\nДополнительно: Ч
+ иркова О.И.\nURALCAMPUS_SYNC_ID:d70bf45ba53a4571dcf8d86a645b42e2\
+ nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:27f14a26b83f88198a40494f463577ef@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T130000
+DTEND;TZID=Asia/Yekaterinburg:20261225T143000
+SUMMARY:Физика (Аудиторные занятия)
+LOCATION:ауд. 407\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 3 пара\nДополнительно: Т
+ имохин О.П.\nURALCAMPUS_SYNC_ID:27f14a26b83f88198a40494f463577ef\
+ nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:e1c27660a014d8a7b6ed49c6b419bfc8@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T145000
+DTEND;TZID=Asia/Yekaterinburg:20261225T162000
+SUMMARY:История (Зачет)
+LOCATION:ауд. 407\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 4 пара\nДополнительно: Ш
+ ачин С.В.\nURALCAMPUS_SYNC_ID:e1c27660a014d8a7b6ed49c6b419bfc8\nURA
+ LCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:7482f6f88ad564f1ccf537d25481e3ae@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261226T090000
+DTEND;TZID=Asia/Yekaterinburg:20261226T103000
+SUMMARY:Химия (Аудиторные занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 1 пара\nДополнительно: Б
+ ортюк Л.А.\nURALCAMPUS_SYNC_ID:7482f6f88ad564f1ccf537d25481e3ae\nU
+ RALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:952827038e426ad988dccb6c5f0be62e@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261226T105000
+DTEND;TZID=Asia/Yekaterinburg:20261226T122000
+SUMMARY:Физическая культура (Аудиторные зан
+ ятия)
+LOCATION:ауд. Спортзал 1\, Полярной-Правды 8\, М
+ урманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 2 пара\nДополнительно: З
+ ахаров А.В.\nURALCAMPUS_SYNC_ID:952827038e426ad988dccb6c5f0be62e\
+ nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:c67e21fa92dbdcbc968a78e70f28b7ee@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261228T090000
+DTEND;TZID=Asia/Yekaterinburg:20261228T103000
+SUMMARY:Физика (Аудиторные занятия)
+LOCATION:ауд. 305\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 1 пара\nДополнительно: Т
+ имохин О.П.\nURALCAMPUS_SYNC_ID:c67e21fa92dbdcbc968a78e70f28b7ee\
+ nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:0bb4facd864ebbc3e2ebd1f5e6315645@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261228T105000
+DTEND;TZID=Asia/Yekaterinburg:20261228T122000
+SUMMARY:Информатика (Аудиторные занятия)
+LOCATION:ауд. 305\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 2 пара\nДополнительно: Т
+ имохин О.П.\nURALCAMPUS_SYNC_ID:0bb4facd864ebbc3e2ebd1f5e6315645\
+ nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:989dff2b06a1f56f8b3d5f57d7ae432c@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261228T130000
+DTEND;TZID=Asia/Yekaterinburg:20261228T143000
+SUMMARY:Введение в специальность (Аудиторны
+ е занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 3 пара\nДополнительно: Ч
+ иркова О.И.\nURALCAMPUS_SYNC_ID:989dff2b06a1f56f8b3d5f57d7ae432c\
+ nURALCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:c362388e18789ffa16eee65c16987420@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261228T145000
+DTEND;TZID=Asia/Yekaterinburg:20261228T162000
+SUMMARY:Обществознание (Аудиторные занятия)
+LOCATION:ауд. 212\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: ПД-198\nПара: 4 пара\nДополнительно: Ш
+ ачин С.В.\nURALCAMPUS_SYNC_ID:c362388e18789ffa16eee65c16987420\nURA
+ LCAMPUS_SOURCE:preco:group:22c2a557-52d9-11ee-ad79-04421acb877d
 END:VEVENT
 END:VCALENDAR
