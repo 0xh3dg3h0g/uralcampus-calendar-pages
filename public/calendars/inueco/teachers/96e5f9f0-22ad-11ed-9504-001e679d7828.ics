@@ -19,29 +19,59 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:cd9a43ac9029e87e66b9fb3117e84323@uralcampus-calendar-pages
+UID:bd011a577cdab6b7be5c38788a426ef4@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261125T171000
-DTEND;TZID=Asia/Yekaterinburg:20261125T182000
-SUMMARY:Финансовая отчетность (Практика)
-LOCATION:ауд. 108\, Кожзаводская 1
+DTSTART;TZID=Asia/Yekaterinburg:20261211T153000
+DTEND;TZID=Asia/Yekaterinburg:20261211T170000
+SUMMARY:Управление корпоративной безопасно
+ стью (Лекция)
+LOCATION:ауд. 101\, Кожзаводская 1
 DESCRIPTION:Источник: Урал Кампус (Университе
  т)\nПреподаватель: Лысенко Юлия Валентин
- овна\nПара: 6 пара\nДополнительно: ЭБЗ-401\nU
- RALCAMPUS_SYNC_ID:cd9a43ac9029e87e66b9fb3117e84323\nURALCAMPUS_SOURCE:inu
- eco:teacher:96e5f9f0-22ad-11ed-9504-001e679d7828
+ овна\nПара: 5 пара\nДополнительно: ЭБ-508\nURA
+ LCAMPUS_SYNC_ID:bd011a577cdab6b7be5c38788a426ef4\nURALCAMPUS_SOURCE:inuec
+ o:teacher:96e5f9f0-22ad-11ed-9504-001e679d7828
 END:VEVENT
 BEGIN:VEVENT
-UID:163b3ef00d86db00352b07409f49511b@uralcampus-calendar-pages
+UID:0da25ca360020ef0cccfc18582ab95ef@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261125T183000
-DTEND;TZID=Asia/Yekaterinburg:20261125T194000
-SUMMARY:Финансовая отчетность (Экзамен)
-LOCATION:ауд. 108\, Кожзаводская 1
+DTSTART;TZID=Asia/Yekaterinburg:20261211T171000
+DTEND;TZID=Asia/Yekaterinburg:20261211T182000
+SUMMARY:Управление корпоративной безопасно
+ стью (Лекция)
+LOCATION:ауд. 101\, Кожзаводская 1
 DESCRIPTION:Источник: Урал Кампус (Университе
  т)\nПреподаватель: Лысенко Юлия Валентин
- овна\nПара: 7 пара\nДополнительно: ЭБЗ-401\nU
- RALCAMPUS_SYNC_ID:163b3ef00d86db00352b07409f49511b\nURALCAMPUS_SOURCE:inu
- eco:teacher:96e5f9f0-22ad-11ed-9504-001e679d7828
+ овна\nПара: 6 пара\nДополнительно: ЭБ-508\nURA
+ LCAMPUS_SYNC_ID:0da25ca360020ef0cccfc18582ab95ef\nURALCAMPUS_SOURCE:inuec
+ o:teacher:96e5f9f0-22ad-11ed-9504-001e679d7828
+END:VEVENT
+BEGIN:VEVENT
+UID:d174013ced2341e5195b6a2bc63ee9ee@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261211T183000
+DTEND;TZID=Asia/Yekaterinburg:20261211T194000
+SUMMARY:Экономическая безопасность (Лекция)
+LOCATION:ауд. 0
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nПреподаватель: Лысенко Юлия Валентин
+ овна\nПара: 7 пара\nДополнительно: ЭБЗ-201/05
+ \, ЭБЗ-201/16\, ЭБЗД-201\nURALCAMPUS_SYNC_ID:d174013ced2341e5195b6
+ a2bc63ee9ee\nURALCAMPUS_SOURCE:inueco:teacher:96e5f9f0-22ad-11ed-9504-001
+ e679d7828
+END:VEVENT
+BEGIN:VEVENT
+UID:05e7209a5e67ad6b5c1762a5025bca59@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261211T195000
+DTEND;TZID=Asia/Yekaterinburg:20261211T205000
+SUMMARY:Экономическая безопасность (Лекция)
+LOCATION:ауд. 0
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nПреподаватель: Лысенко Юлия Валентин
+ овна\nПара: 8 пара\nДополнительно: ЭБЗ-201/05
+ \, ЭБЗ-201/16\, ЭБЗД-201\nURALCAMPUS_SYNC_ID:05e7209a5e67ad6b5c176
+ 2a5025bca59\nURALCAMPUS_SOURCE:inueco:teacher:96e5f9f0-22ad-11ed-9504-001
+ e679d7828
 END:VEVENT
 END:VCALENDAR

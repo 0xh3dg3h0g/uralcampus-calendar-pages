@@ -17,4 +17,34 @@ TZNAME:+05
 DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:d5a27f9d3b3310dab84f239c12b46d34@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261212T152000
+DTEND;TZID=Asia/Yekaterinburg:20261212T165000
+SUMMARY:Статистика (теория статистики\, соци
+ ально-экономическая статистика) (Практи
+ ка)
+LOCATION:ауд. 110
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: МЗ-301/01а\nПара: 5 пара\nДополнит
+ ельно: Сергеичева И. А.\nURALCAMPUS_SYNC_ID:d5a27f9d3b33
+ 10dab84f239c12b46d34\nURALCAMPUS_SOURCE:inueco:group:a09d1d56-282f-11ed-a
+ d61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:389b0b6decbd2a498dac23047786fe8e@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261212T170000
+DTEND;TZID=Asia/Yekaterinburg:20261212T181000
+SUMMARY:Статистика (теория статистики\, соци
+ ально-экономическая статистика) (Практи
+ ка)
+LOCATION:ауд. 110
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: МЗ-301/01а\nПара: 6 пара\nДополнит
+ ельно: Сергеичева И. А.\nURALCAMPUS_SYNC_ID:389b0b6decbd
+ 2a498dac23047786fe8e\nURALCAMPUS_SOURCE:inueco:group:a09d1d56-282f-11ed-a
+ d61-04421acb877d
+END:VEVENT
 END:VCALENDAR
