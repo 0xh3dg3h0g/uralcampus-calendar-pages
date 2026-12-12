@@ -18,29 +18,57 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5fea0f60f93cfb94512081bc223fb97e@uralcampus-calendar-pages
+UID:d7997c7364e2b313494d237c992bbc4b@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261128T170000
-DTEND;TZID=Asia/Yekaterinburg:20261128T181000
+DTSTART;TZID=Asia/Yekaterinburg:20261212T134000
+DTEND;TZID=Asia/Yekaterinburg:20261212T151000
+SUMMARY:Основы системного анализа (Практика
+ )
+LOCATION:ауд. 319\, Комсомольский проспект 113А
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: ГМУЗ-101/04а\nПара: 4 пара\nДополн
+ ительно: Завьялов О. Г.\nURALCAMPUS_SYNC_ID:d7997c7364e2
+ b313494d237c992bbc4b\nURALCAMPUS_SOURCE:inueco:group:9ae7f8d8-282f-11ed-a
+ d61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:938acdd2a7ce8e01b7289a2144f3ed1e@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261212T152000
+DTEND;TZID=Asia/Yekaterinburg:20261212T165000
+SUMMARY:Основы системного анализа (Практика
+ )
+LOCATION:ауд. 319\, Комсомольский проспект 113А
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: ГМУЗ-101/04а\nПара: 5 пара\nДополн
+ ительно: Завьялов О. Г.\nURALCAMPUS_SYNC_ID:938acdd2a7ce
+ 8e01b7289a2144f3ed1e\nURALCAMPUS_SOURCE:inueco:group:9ae7f8d8-282f-11ed-a
+ d61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:c05ede68be697384299946abcc24aa11@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261214T171000
+DTEND;TZID=Asia/Yekaterinburg:20261214T182000
 SUMMARY:История России (Лекция)
 LOCATION:ауд. 0
 DESCRIPTION:Источник: Урал Кампус (Университе
  т)\nГруппа: ГМУЗ-101/04а\nПара: 6 пара\nДополн
- ительно: Тейтельбаум Е.Г.\nURALCAMPUS_SYNC_ID:5fea0f6
- 0f93cfb94512081bc223fb97e\nURALCAMPUS_SOURCE:inueco:group:9ae7f8d8-282f-1
+ ительно: Тейтельбаум Е.Г.\nURALCAMPUS_SYNC_ID:c05ede6
+ 8be697384299946abcc24aa11\nURALCAMPUS_SOURCE:inueco:group:9ae7f8d8-282f-1
  1ed-ad61-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:63194846ec22ec33bb896d24e144ee23@uralcampus-calendar-pages
+UID:d4a34d4db992af0ed579576e51d02905@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261128T182000
-DTEND;TZID=Asia/Yekaterinburg:20261128T193000
+DTSTART;TZID=Asia/Yekaterinburg:20261214T183000
+DTEND;TZID=Asia/Yekaterinburg:20261214T194000
 SUMMARY:История России (Лекция)
 LOCATION:ауд. 0
 DESCRIPTION:Источник: Урал Кампус (Университе
  т)\nГруппа: ГМУЗ-101/04а\nПара: 7 пара\nДополн
- ительно: Тейтельбаум Е.Г.\nURALCAMPUS_SYNC_ID:6319484
- 6ec22ec33bb896d24e144ee23\nURALCAMPUS_SOURCE:inueco:group:9ae7f8d8-282f-1
+ ительно: Тейтельбаум Е.Г.\nURALCAMPUS_SYNC_ID:d4a34d4
+ db992af0ed579576e51d02905\nURALCAMPUS_SOURCE:inueco:group:9ae7f8d8-282f-1
  1ed-ad61-04421acb877d
 END:VEVENT
 END:VCALENDAR
