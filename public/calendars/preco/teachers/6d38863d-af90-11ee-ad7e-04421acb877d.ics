@@ -19,36 +19,6 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2381bc9e56e895c1b1b34724826f956d@uralcampus-calendar-pages
-DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261203T120000
-DTEND;TZID=Asia/Yekaterinburg:20261203T133000
-SUMMARY:Психология общения (Аудиторные заня
- тия)
-LOCATION:ауд. Лаб.к. 207\, Комсомольский проспе
- кт 113А
-DESCRIPTION:Источник: Урал Кампус (Колледж)\nПр
- еподаватель: Баричко Светлана Борисовн
- а\nПара: 3 пара\nДополнительно: Ф-332к\, Ф-332А
- к\nURALCAMPUS_SYNC_ID:2381bc9e56e895c1b1b34724826f956d\nURALCAMPUS_SOURC
- E:preco:teacher:6d38863d-af90-11ee-ad7e-04421acb877d
-END:VEVENT
-BEGIN:VEVENT
-UID:358d197bc2851aedb0e132b0d419c6ee@uralcampus-calendar-pages
-DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261210T120000
-DTEND;TZID=Asia/Yekaterinburg:20261210T133000
-SUMMARY:Психология общения (Аудиторные заня
- тия)
-LOCATION:ауд. Лаб.к. 207\, Комсомольский проспе
- кт 113А
-DESCRIPTION:Источник: Урал Кампус (Колледж)\nПр
- еподаватель: Баричко Светлана Борисовн
- а\nПара: 3 пара\nДополнительно: Ф-332к\, Ф-332А
- к\nURALCAMPUS_SYNC_ID:358d197bc2851aedb0e132b0d419c6ee\nURALCAMPUS_SOURC
- E:preco:teacher:6d38863d-af90-11ee-ad7e-04421acb877d
-END:VEVENT
-BEGIN:VEVENT
 UID:b0648037022dc67805aa7aac9b538f9c@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261219T083000
@@ -102,6 +72,33 @@ DESCRIPTION:Источник: Урал Кампус (Колледж)\nПр
  еподаватель: Баричко Светлана Борисовн
  а\nПара: 4 пара\nДополнительно: Ф/оз-302А\nURAL
  CAMPUS_SYNC_ID:1da4f123c616bf9638184add6bef87ee\nURALCAMPUS_SOURCE:preco:
+ teacher:6d38863d-af90-11ee-ad7e-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:a07aed651050f23f7ae95e38be5cd57c@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261221T083000
+DTEND;TZID=Asia/Yekaterinburg:20261221T100000
+SUMMARY:Психология общения (Экзамен)
+LOCATION:ауд. 422\, Комсомольский проспект 113А
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nПр
+ еподаватель: Баричко Светлана Борисовн
+ а\nПара: 1 пара\nДополнительно: Ф-332к\, Ф-332А
+ к\nURALCAMPUS_SYNC_ID:a07aed651050f23f7ae95e38be5cd57c\nURALCAMPUS_SOURC
+ E:preco:teacher:6d38863d-af90-11ee-ad7e-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:60af67465fb76216155c38d666aa8ffd@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261226T120000
+DTEND;TZID=Asia/Yekaterinburg:20261226T133000
+SUMMARY:Психология общения (Экзамен)
+LOCATION:ауд. Лаб.к. 207\, Комсомольский проспе
+ кт 113А
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nПр
+ еподаватель: Баричко Светлана Борисовн
+ а\nПара: 3 пара\nДополнительно: Ф/оз-302А\nURAL
+ CAMPUS_SYNC_ID:60af67465fb76216155c38d666aa8ffd\nURALCAMPUS_SOURCE:preco:
  teacher:6d38863d-af90-11ee-ad7e-04421acb877d
 END:VEVENT
 END:VCALENDAR
