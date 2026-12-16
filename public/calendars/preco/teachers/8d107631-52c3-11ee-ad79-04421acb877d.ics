@@ -18,4 +18,32 @@ TZNAME:+05
 DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:ac04d44f33e93911839fde490c23e6ee@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261219T090000
+DTEND;TZID=Asia/Yekaterinburg:20261219T103000
+SUMMARY:Административное право (Аудиторные 
+ занятия)
+LOCATION:ауд. 307\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nПр
+ еподаватель: Рашева Наталья Юрьевна\nПа
+ ра: 1 пара\nДополнительно: ПД-298\nURALCAMPUS_SYNC_I
+ D:ac04d44f33e93911839fde490c23e6ee\nURALCAMPUS_SOURCE:preco:teacher:8d107
+ 631-52c3-11ee-ad79-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:41e6b825edce3ef2d8f98e5fb921b975@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261219T090000
+DTEND;TZID=Asia/Yekaterinburg:20261219T103000
+SUMMARY:Административное право (Аудиторные 
+ занятия)
+LOCATION:ауд. 307\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nПр
+ еподаватель: Рашева Наталья Юрьевна\nПа
+ ра: 1 пара\nДополнительно: ПД-299\nURALCAMPUS_SYNC_I
+ D:41e6b825edce3ef2d8f98e5fb921b975\nURALCAMPUS_SOURCE:preco:teacher:8d107
+ 631-52c3-11ee-ad79-04421acb877d
+END:VEVENT
 END:VCALENDAR

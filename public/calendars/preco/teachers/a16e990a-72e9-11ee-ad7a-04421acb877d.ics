@@ -18,4 +18,18 @@ TZNAME:+05
 DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:7ce3a101386409ecf8875ce3b3524896@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261216T163000
+DTEND;TZID=Asia/Yekaterinburg:20261216T180000
+SUMMARY:Основы бережливого производства (Ау
+ диторные занятия)
+LOCATION:ауд. 303\, Полярной-Правды 8\, Мурманск
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nПр
+ еподаватель: Чекулаева Александра Олег
+ овна\nПара: 5 пара\nДополнительно: Ю-287\, Ю-2
+ 86А\nURALCAMPUS_SYNC_ID:7ce3a101386409ecf8875ce3b3524896\nURALCAMPUS_SOU
+ RCE:preco:teacher:a16e990a-72e9-11ee-ad7a-04421acb877d
+END:VEVENT
 END:VCALENDAR

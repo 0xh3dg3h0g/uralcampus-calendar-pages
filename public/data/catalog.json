@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T20:19:14.011Z",
+  "generatedAt": "2026-12-16T12:22:46.668Z",
   "timeZone": "Asia/Yekaterinburg",
   "horizon": {
     "start": "2026-12-16",
@@ -26,7 +26,7 @@
       "guid": "9ae7f8c5-282f-11ed-ad61-04421acb877d",
       "path": "calendars/inueco/groups/9ae7f8c5-282f-11ed-ad61-04421acb877d.ics",
       "archivePath": "calendars/inueco/groups/9ae7f8c5-282f-11ed-ad61-04421acb877d.ics.old",
-      "eventCount": 16,
+      "eventCount": 15,
       "archiveEventCount": 168,
       "status": "ok"
     },
@@ -169,7 +169,7 @@
       "guid": "9ae7f8d0-282f-11ed-ad61-04421acb877d",
       "path": "calendars/inueco/groups/9ae7f8d0-282f-11ed-ad61-04421acb877d.ics",
       "archivePath": "calendars/inueco/groups/9ae7f8d0-282f-11ed-ad61-04421acb877d.ics.old",
-      "eventCount": 11,
+      "eventCount": 9,
       "archiveEventCount": 180,
       "status": "ok"
     },
@@ -377,10 +377,9 @@
       "guid": "9376a0ad-6012-11ed-ad65-04421acb877d",
       "path": "calendars/inueco/groups/9376a0ad-6012-11ed-ad65-04421acb877d.ics",
       "archivePath": "calendars/inueco/groups/9376a0ad-6012-11ed-ad65-04421acb877d.ics.old",
-      "eventCount": 2,
-      "archiveEventCount": 30,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/9376a0ad-6012-11ed-ad65-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "eventCount": 0,
+      "archiveEventCount": 32,
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -687,7 +686,8 @@
       "archivePath": "calendars/inueco/groups/9ae7f8e8-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 54,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/9ae7f8e8-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -1006,10 +1006,9 @@
       "guid": "9ae7f8f4-282f-11ed-ad61-04421acb877d",
       "path": "calendars/inueco/groups/9ae7f8f4-282f-11ed-ad61-04421acb877d.ics",
       "archivePath": "calendars/inueco/groups/9ae7f8f4-282f-11ed-ad61-04421acb877d.ics.old",
-      "eventCount": 0,
+      "eventCount": 2,
       "archiveEventCount": 61,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/9ae7f8f4-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -1414,7 +1413,8 @@
       "archivePath": "calendars/inueco/groups/a09d1cec-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 26,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/a09d1cec-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -1581,8 +1581,7 @@
       "archivePath": "calendars/inueco/groups/a09d1cf4-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 26,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/a09d1cf4-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -2127,7 +2126,8 @@
       "archivePath": "calendars/inueco/groups/a09d1d0e-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/a09d1d0e-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -2182,8 +2182,7 @@
       "archivePath": "calendars/inueco/groups/f18eb639-6e2a-11f1-ad9c-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 2,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/f18eb639-6e2a-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -2798,8 +2797,7 @@
       "archivePath": "calendars/inueco/groups/4b17893e-60fb-11ef-ad90-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/4b17893e-60fb-11ef-ad90-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -2854,7 +2852,8 @@
       "archivePath": "calendars/inueco/groups/5cc3f100-5894-11f0-ad93-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/5cc3f100-5894-11f0-ad93-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -3397,10 +3396,9 @@
       "guid": "4bbca901-60fb-11ef-ad90-04421acb877d",
       "path": "calendars/inueco/groups/4bbca901-60fb-11ef-ad90-04421acb877d.ics",
       "archivePath": "calendars/inueco/groups/4bbca901-60fb-11ef-ad90-04421acb877d.ics.old",
-      "eventCount": 19,
-      "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/4bbca901-60fb-11ef-ad90-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "eventCount": 8,
+      "archiveEventCount": 19,
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -3581,7 +3579,8 @@
       "archivePath": "calendars/inueco/groups/a09d1d44-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 12,
       "archiveEventCount": 175,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/a09d1d44-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -4000,8 +3999,7 @@
       "archivePath": "calendars/inueco/groups/5cc3f106-5894-11f0-ad93-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/5cc3f106-5894-11f0-ad93-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -4322,7 +4320,8 @@
       "archivePath": "calendars/inueco/groups/a09d1d59-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/a09d1d59-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -4587,8 +4586,7 @@
       "archivePath": "calendars/inueco/groups/a69991b7-1878-11f1-ad98-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 26,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/a69991b7-1878-11f1-ad98-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -5049,7 +5047,8 @@
       "archivePath": "calendars/inueco/groups/a09d1d65-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 6,
       "archiveEventCount": 50,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/a09d1d65-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -5200,10 +5199,9 @@
       "guid": "a09d1d6c-282f-11ed-ad61-04421acb877d",
       "path": "calendars/inueco/groups/a09d1d6c-282f-11ed-ad61-04421acb877d.ics",
       "archivePath": "calendars/inueco/groups/a09d1d6c-282f-11ed-ad61-04421acb877d.ics.old",
-      "eventCount": 4,
-      "archiveEventCount": 24,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/a09d1d6c-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "eventCount": 2,
+      "archiveEventCount": 28,
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -6195,8 +6193,7 @@
       "archivePath": "calendars/inueco/groups/4bbcb408-60fb-11ef-ad90-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/4bbcb408-60fb-11ef-ad90-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -6349,7 +6346,8 @@
       "archivePath": "calendars/inueco/groups/a09d1da1-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/a09d1da1-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -6795,9 +6793,8 @@
       "path": "calendars/inueco/groups/a69991c4-1878-11f1-ad98-04421acb877d.ics",
       "archivePath": "calendars/inueco/groups/a69991c4-1878-11f1-ad98-04421acb877d.ics.old",
       "eventCount": 2,
-      "archiveEventCount": 53,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/a69991c4-1878-11f1-ad98-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "archiveEventCount": 55,
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -7090,7 +7087,8 @@
       "archivePath": "calendars/inueco/groups/fa5971d2-958b-11ee-ad7d-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/fa5971d2-958b-11ee-ad7d-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -7409,10 +7407,9 @@
       "guid": "a09d1dc4-282f-11ed-ad61-04421acb877d",
       "path": "calendars/inueco/groups/a09d1dc4-282f-11ed-ad61-04421acb877d.ics",
       "archivePath": "calendars/inueco/groups/a09d1dc4-282f-11ed-ad61-04421acb877d.ics.old",
-      "eventCount": 10,
-      "archiveEventCount": 160,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/a09d1dc4-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "eventCount": 9,
+      "archiveEventCount": 168,
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -7817,7 +7814,8 @@
       "archivePath": "calendars/inueco/groups/4bbcba19-60fb-11ef-ad90-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/4bbcba19-60fb-11ef-ad90-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -7984,8 +7982,7 @@
       "archivePath": "calendars/inueco/groups/ada411ba-d4f4-11f0-ad96-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/ada411ba-d4f4-11f0-ad96-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -8586,7 +8583,8 @@
       "archivePath": "calendars/inueco/groups/4a01d722-7f3f-11f0-ad96-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 26,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/4a01d722-7f3f-11f0-ad96-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -8599,8 +8597,7 @@
       "archivePath": "calendars/inueco/groups/d74f4881-9f78-11f1-ad9c-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 26,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/d74f4881-9f78-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -9201,8 +9198,7 @@
       "archivePath": "calendars/inueco/groups/a695344e-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/a695344e-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -9327,7 +9323,8 @@
       "archivePath": "calendars/inueco/groups/7015fa82-6e2c-11f1-ad9c-04421acb877d.ics.old",
       "eventCount": 18,
       "archiveEventCount": 21,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/7015fa82-6e2c-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -9788,8 +9785,7 @@
       "archivePath": "calendars/inueco/groups/dd173811-58a4-11f0-ad93-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 65,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/dd173811-58a4-11f0-ad93-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -10096,7 +10092,8 @@
       "archivePath": "calendars/inueco/groups/a695346e-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 2,
       "archiveEventCount": 53,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/a695346e-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -10389,8 +10386,7 @@
       "archivePath": "calendars/inueco/groups/a6953479-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/a6953479-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -10823,7 +10819,8 @@
       "archivePath": "calendars/inueco/groups/a6953489-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/a6953489-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -11004,8 +11001,7 @@
       "archivePath": "calendars/inueco/groups/a69991f6-1878-11f1-ad98-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 42,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/a69991f6-1878-11f1-ad98-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -11089,7 +11085,7 @@
       "eventCount": 0,
       "archiveEventCount": 0,
       "status": "stale",
-      "error": "fetch failed"
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/a6953491-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -11242,7 +11238,8 @@
       "archivePath": "calendars/inueco/groups/a6953499-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 26,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/a6953499-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -11421,10 +11418,9 @@
       "guid": "a69534a4-282f-11ed-ad61-04421acb877d",
       "path": "calendars/inueco/groups/a69534a4-282f-11ed-ad61-04421acb877d.ics",
       "archivePath": "calendars/inueco/groups/a69534a4-282f-11ed-ad61-04421acb877d.ics.old",
-      "eventCount": 0,
+      "eventCount": 12,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/a69534a4-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -11745,7 +11741,8 @@
       "archivePath": "calendars/inueco/groups/7015fa83-6e2c-11f1-ad9c-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 54,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/7015fa83-6e2c-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -12038,8 +12035,7 @@
       "archivePath": "calendars/inueco/groups/a69534c7-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 15,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/a69534c7-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -12304,7 +12300,8 @@
       "archivePath": "calendars/inueco/groups/a69534d3-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/a69534d3-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -12653,8 +12650,7 @@
       "archivePath": "calendars/inueco/groups/4c750f23-60fb-11ef-ad90-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/4c750f23-60fb-11ef-ad90-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -12849,7 +12845,8 @@
       "archivePath": "calendars/inueco/groups/7015fc15-6e2c-11f1-ad9c-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 17,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/7015fc15-6e2c-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -13224,10 +13221,9 @@
       "guid": "ac923377-282f-11ed-ad61-04421acb877d",
       "path": "calendars/inueco/groups/ac923377-282f-11ed-ad61-04421acb877d.ics",
       "archivePath": "calendars/inueco/groups/ac923377-282f-11ed-ad61-04421acb877d.ics.old",
-      "eventCount": 4,
-      "archiveEventCount": 23,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/ac923377-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "eventCount": 0,
+      "archiveEventCount": 27,
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -13422,7 +13418,8 @@
       "archivePath": "calendars/inueco/groups/ac923385-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 58,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/ac923385-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -13604,7 +13601,7 @@
       "eventCount": 0,
       "archiveEventCount": 0,
       "status": "stale",
-      "error": "fetch failed"
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/ac923390-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -13841,8 +13838,7 @@
       "archivePath": "calendars/inueco/groups/ac92339e-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/ac92339e-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -13981,7 +13977,8 @@
       "archivePath": "calendars/inueco/groups/ac9233a7-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 48,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/ac9233a7-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -14428,8 +14425,7 @@
       "archivePath": "calendars/inueco/groups/ac9233c2-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 25,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/ac9233c2-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -14554,7 +14550,8 @@
       "archivePath": "calendars/inueco/groups/ac9233c8-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 25,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/ac9233c8-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15041,10 +15038,9 @@
       "guid": "7015fd18-6e2c-11f1-ad9c-04421acb877d",
       "path": "calendars/inueco/groups/7015fd18-6e2c-11f1-ad9c-04421acb877d.ics",
       "archivePath": "calendars/inueco/groups/7015fd18-6e2c-11f1-ad9c-04421acb877d.ics.old",
-      "eventCount": 0,
+      "eventCount": 12,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/7015fd18-6e2c-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -15099,7 +15095,8 @@
       "archivePath": "calendars/inueco/groups/dd17382e-58a4-11f0-ad93-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/dd17382e-58a4-11f0-ad93-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15323,7 +15320,7 @@
       "eventCount": 0,
       "archiveEventCount": 43,
       "status": "stale",
-      "error": "fetch failed"
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/89139644-c629-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15393,7 +15390,7 @@
       "eventCount": 0,
       "archiveEventCount": 45,
       "status": "stale",
-      "error": "fetch failed"
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/3d8323c0-7027-11ef-ad90-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15435,7 +15432,7 @@
       "eventCount": 0,
       "archiveEventCount": 0,
       "status": "stale",
-      "error": "fetch failed"
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/7016066b-6e2c-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15449,7 +15446,7 @@
       "eventCount": 0,
       "archiveEventCount": 0,
       "status": "stale",
-      "error": "fetch failed"
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/dd173831-58a4-11f0-ad93-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15463,7 +15460,7 @@
       "eventCount": 0,
       "archiveEventCount": 0,
       "status": "stale",
-      "error": "fetch failed"
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/dd173832-58a4-11f0-ad93-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15477,7 +15474,7 @@
       "eventCount": 0,
       "archiveEventCount": 0,
       "status": "stale",
-      "error": "fetch failed"
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/dd173833-58a4-11f0-ad93-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15491,7 +15488,7 @@
       "eventCount": 0,
       "archiveEventCount": 0,
       "status": "stale",
-      "error": "fetch failed"
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/dd173834-58a4-11f0-ad93-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15505,7 +15502,7 @@
       "eventCount": 17,
       "archiveEventCount": 0,
       "status": "stale",
-      "error": "fetch failed"
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/7016067e-6e2c-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15519,7 +15516,7 @@
       "eventCount": 0,
       "archiveEventCount": 0,
       "status": "stale",
-      "error": "fetch failed"
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/dd173835-58a4-11f0-ad93-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15533,7 +15530,7 @@
       "eventCount": 0,
       "archiveEventCount": 0,
       "status": "stale",
-      "error": "fetch failed"
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/dd173836-58a4-11f0-ad93-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15547,7 +15544,7 @@
       "eventCount": 0,
       "archiveEventCount": 0,
       "status": "stale",
-      "error": "fetch failed"
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/dd173837-58a4-11f0-ad93-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15561,7 +15558,7 @@
       "eventCount": 0,
       "archiveEventCount": 0,
       "status": "stale",
-      "error": "fetch failed"
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/dd173838-58a4-11f0-ad93-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15575,7 +15572,7 @@
       "eventCount": 0,
       "archiveEventCount": 0,
       "status": "stale",
-      "error": "fetch failed"
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/dd173839-58a4-11f0-ad93-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15589,7 +15586,7 @@
       "eventCount": 0,
       "archiveEventCount": 0,
       "status": "stale",
-      "error": "fetch failed"
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/701606a3-6e2c-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15603,7 +15600,7 @@
       "eventCount": 0,
       "archiveEventCount": 1,
       "status": "stale",
-      "error": "fetch failed"
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/6427223f-64f7-11ef-ad90-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15617,7 +15614,7 @@
       "eventCount": 0,
       "archiveEventCount": 1,
       "status": "stale",
-      "error": "fetch failed"
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/701606a4-6e2c-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15631,7 +15628,7 @@
       "eventCount": 0,
       "archiveEventCount": 1,
       "status": "stale",
-      "error": "fetch failed"
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/701606a5-6e2c-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15645,7 +15642,7 @@
       "eventCount": 0,
       "archiveEventCount": 1,
       "status": "stale",
-      "error": "fetch failed"
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/701606a6-6e2c-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15658,8 +15655,7 @@
       "archivePath": "calendars/inueco/groups/70160701-6e2c-11f1-ad9c-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 1,
-      "status": "stale",
-      "error": "fetch failed"
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -15672,7 +15668,8 @@
       "archivePath": "calendars/inueco/groups/701607c8-6e2c-11f1-ad9c-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 1,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/701607c8-6e2c-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15685,7 +15682,8 @@
       "archivePath": "calendars/inueco/groups/70160835-6e2c-11f1-ad9c-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 1,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/70160835-6e2c-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15698,7 +15696,8 @@
       "archivePath": "calendars/inueco/groups/701608cc-6e2c-11f1-ad9c-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 1,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/701608cc-6e2c-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15711,7 +15710,8 @@
       "archivePath": "calendars/inueco/groups/701608cd-6e2c-11f1-ad9c-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 1,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/701608cd-6e2c-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15724,7 +15724,8 @@
       "archivePath": "calendars/inueco/groups/70160937-6e2c-11f1-ad9c-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 1,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/70160937-6e2c-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15737,7 +15738,8 @@
       "archivePath": "calendars/inueco/groups/d74f48bc-9f78-11f1-ad9c-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 45,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/d74f48bc-9f78-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15751,7 +15753,7 @@
       "eventCount": 0,
       "archiveEventCount": 0,
       "status": "stale",
-      "error": "fetch failed"
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/ac9233d2-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15765,7 +15767,7 @@
       "eventCount": 0,
       "archiveEventCount": 0,
       "status": "stale",
-      "error": "fetch failed"
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/ac9233d3-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15778,7 +15780,8 @@
       "archivePath": "calendars/inueco/groups/ac9233d4-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/ac9233d4-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15792,7 +15795,7 @@
       "eventCount": 0,
       "archiveEventCount": 0,
       "status": "stale",
-      "error": "fetch failed"
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/9f986ade-6012-11ed-ad65-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15805,7 +15808,8 @@
       "archivePath": "calendars/inueco/groups/69c08f03-d1ec-11ed-ad72-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/69c08f03-d1ec-11ed-ad72-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15818,7 +15822,8 @@
       "archivePath": "calendars/inueco/groups/ac9233d5-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/ac9233d5-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15831,7 +15836,8 @@
       "archivePath": "calendars/inueco/groups/ac9233d6-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/ac9233d6-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15844,7 +15850,8 @@
       "archivePath": "calendars/inueco/groups/ac9233d7-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/ac9233d7-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15857,7 +15864,8 @@
       "archivePath": "calendars/inueco/groups/ac9233d8-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/ac9233d8-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15870,7 +15878,8 @@
       "archivePath": "calendars/inueco/groups/ac9233d9-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/ac9233d9-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15883,7 +15892,8 @@
       "archivePath": "calendars/inueco/groups/e2f12d76-e73c-11ee-ad81-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/e2f12d76-e73c-11ee-ad81-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15896,7 +15906,8 @@
       "archivePath": "calendars/inueco/groups/07fc1b49-e73d-11ee-ad81-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/07fc1b49-e73d-11ee-ad81-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15909,7 +15920,8 @@
       "archivePath": "calendars/inueco/groups/ac9233da-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/ac9233da-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -15922,7 +15934,8 @@
       "archivePath": "calendars/inueco/groups/ac9233db-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/ac9233db-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -16005,7 +16018,8 @@
       "archivePath": "calendars/inueco/groups/47fb4f73-1883-11f1-ad98-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 57,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/47fb4f73-1883-11f1-ad98-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -16186,7 +16200,8 @@
       "archivePath": "calendars/inueco/groups/ac9233e4-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 42,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/ac9233e4-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -16227,8 +16242,7 @@
       "archivePath": "calendars/inueco/groups/a5c71e46-6012-11ed-ad65-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 42,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/a5c71e46-6012-11ed-ad65-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -16395,7 +16409,8 @@
       "archivePath": "calendars/inueco/groups/ac9233eb-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 53,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/ac9233eb-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -16562,7 +16577,8 @@
       "archivePath": "calendars/inueco/groups/ac9233f2-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 51,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/ac9233f2-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -16743,7 +16759,8 @@
       "archivePath": "calendars/inueco/groups/0625044e-958b-11ee-ad7d-04421acb877d.ics.old",
       "eventCount": 7,
       "archiveEventCount": 29,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/0625044e-958b-11ee-ad7d-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -16754,10 +16771,9 @@
       "guid": "308b5688-958b-11ee-ad7d-04421acb877d",
       "path": "calendars/inueco/groups/308b5688-958b-11ee-ad7d-04421acb877d.ics",
       "archivePath": "calendars/inueco/groups/308b5688-958b-11ee-ad7d-04421acb877d.ics.old",
-      "eventCount": 13,
-      "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/308b5688-958b-11ee-ad7d-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "eventCount": 7,
+      "archiveEventCount": 13,
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -16951,7 +16967,8 @@
       "archivePath": "calendars/inueco/groups/ac923401-282f-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 17,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/group/ac923401-282f-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -17258,8 +17275,7 @@
       "archivePath": "calendars/inueco/teachers/f6d12c66-bb2e-11f1-ad9c-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/teacher/f6d12c66-bb2e-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -17272,7 +17288,8 @@
       "archivePath": "calendars/inueco/teachers/769f2a43-c205-11f1-ad9c-04421acb877d.ics.old",
       "eventCount": 4,
       "archiveEventCount": 10,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/teacher/769f2a43-c205-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -17817,7 +17834,8 @@
       "archivePath": "calendars/inueco/teachers/9bb6ac7f-c39c-11f1-ad9c-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 2,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/teacher/9bb6ac7f-c39c-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -17870,10 +17888,9 @@
       "guid": "46c269d2-60fb-11ef-ad90-04421acb877d",
       "path": "calendars/inueco/teachers/46c269d2-60fb-11ef-ad90-04421acb877d.ics",
       "archivePath": "calendars/inueco/teachers/46c269d2-60fb-11ef-ad90-04421acb877d.ics.old",
-      "eventCount": 5,
-      "archiveEventCount": 51,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/teacher/46c269d2-60fb-11ef-ad90-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "eventCount": 2,
+      "archiveEventCount": 56,
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -18446,8 +18463,7 @@
       "archivePath": "calendars/inueco/teachers/a70325a4-2e7f-11f1-ad9b-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/teacher/a70325a4-2e7f-11f1-ad9b-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -18544,7 +18560,8 @@
       "archivePath": "calendars/inueco/teachers/104464e5-a82c-11f1-ad9c-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 1,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/teacher/104464e5-a82c-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -19045,10 +19062,9 @@
       "guid": "a086f39c-22a7-11ed-9504-001e679d7828",
       "path": "calendars/inueco/teachers/a086f39c-22a7-11ed-9504-001e679d7828.ics",
       "archivePath": "calendars/inueco/teachers/a086f39c-22a7-11ed-9504-001e679d7828.ics.old",
-      "eventCount": 15,
-      "archiveEventCount": 136,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/teacher/a086f39c-22a7-11ed-9504-001e679d7828?datebegin=16-12-2026&dateend=16-06-2027"
+      "eventCount": 13,
+      "archiveEventCount": 151,
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -19313,7 +19329,8 @@
       "archivePath": "calendars/inueco/teachers/50ca887f-6388-11ef-ad90-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/teacher/50ca887f-6388-11ef-ad90-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "inueco",
@@ -19648,8 +19665,7 @@
       "archivePath": "calendars/inueco/teachers/1d7a0459-a1f8-11f1-ad9c-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 2,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/university/teacher/1d7a0459-a1f8-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "inueco",
@@ -19956,7 +19972,8 @@
       "archivePath": "calendars/preco/groups/f1816649-eabc-11eb-b43c-ecf4bb0e5285.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/group/f1816649-eabc-11eb-b43c-ecf4bb0e5285?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "preco",
@@ -20219,10 +20236,9 @@
       "guid": "7ea42c88-3cd5-11ee-ad77-04421acb877d",
       "path": "calendars/preco/groups/7ea42c88-3cd5-11ee-ad77-04421acb877d.ics",
       "archivePath": "calendars/preco/groups/7ea42c88-3cd5-11ee-ad77-04421acb877d.ics.old",
-      "eventCount": 37,
-      "archiveEventCount": 192,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/group/7ea42c88-3cd5-11ee-ad77-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "eventCount": 25,
+      "archiveEventCount": 219,
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -20669,7 +20685,8 @@
       "archivePath": "calendars/preco/groups/5d40f04e-73c4-11ee-ad7a-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/group/5d40f04e-73c4-11ee-ad7a-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "preco",
@@ -20765,9 +20782,8 @@
       "path": "calendars/preco/groups/0542f5b8-7db7-11f0-ad96-04421acb877d.ics",
       "archivePath": "calendars/preco/groups/0542f5b8-7db7-11f0-ad96-04421acb877d.ics.old",
       "eventCount": 14,
-      "archiveEventCount": 167,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/group/0542f5b8-7db7-11f0-ad96-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "archiveEventCount": 181,
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -21326,7 +21342,8 @@
       "archivePath": "calendars/preco/groups/47f70af7-b399-11ee-ad7f-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 22,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/group/47f70af7-b399-11ee-ad7f-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "preco",
@@ -21351,10 +21368,9 @@
       "guid": "0c3e8d7d-b4f0-11ee-ad7f-04421acb877d",
       "path": "calendars/preco/groups/0c3e8d7d-b4f0-11ee-ad7f-04421acb877d.ics",
       "archivePath": "calendars/preco/groups/0c3e8d7d-b4f0-11ee-ad7f-04421acb877d.ics.old",
-      "eventCount": 16,
-      "archiveEventCount": 6,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/group/0c3e8d7d-b4f0-11ee-ad7f-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "eventCount": 0,
+      "archiveEventCount": 22,
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -21941,8 +21957,7 @@
       "archivePath": "calendars/preco/groups/903cc688-afec-11f0-ad96-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/group/903cc688-afec-11f0-ad96-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -22040,7 +22055,7 @@
       "eventCount": 40,
       "archiveEventCount": 143,
       "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/group/f181664d-eabc-11eb-b43c-ecf4bb0e5285?datebegin=16-12-2026&dateend=16-06-2027"
+      "error": "fetch failed"
     },
     {
       "institution": "preco",
@@ -22054,7 +22069,7 @@
       "eventCount": 34,
       "archiveEventCount": 151,
       "status": "stale",
-      "error": "fetch failed"
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/group/ff4f8bc5-3db5-11ee-ad78-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "preco",
@@ -22081,7 +22096,8 @@
       "archivePath": "calendars/preco/groups/66fc9d9b-3cda-11ee-ad77-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/group/66fc9d9b-3cda-11ee-ad77-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "preco",
@@ -22358,10 +22374,9 @@
       "guid": "98831f91-4e07-11ee-ad78-04421acb877d",
       "path": "calendars/preco/groups/98831f91-4e07-11ee-ad78-04421acb877d.ics",
       "archivePath": "calendars/preco/groups/98831f91-4e07-11ee-ad78-04421acb877d.ics.old",
-      "eventCount": 6,
-      "archiveEventCount": 130,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/group/98831f91-4e07-11ee-ad78-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "eventCount": 10,
+      "archiveEventCount": 136,
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -22612,7 +22627,8 @@
       "archivePath": "calendars/preco/groups/8c1815d7-25bb-11ed-ad61-04421acb877d.ics.old",
       "eventCount": 12,
       "archiveEventCount": 198,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/group/8c1815d7-25bb-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "preco",
@@ -22721,10 +22737,9 @@
       "guid": "5b2b71f0-52d9-11ee-ad79-04421acb877d",
       "path": "calendars/preco/groups/5b2b71f0-52d9-11ee-ad79-04421acb877d.ics",
       "archivePath": "calendars/preco/groups/5b2b71f0-52d9-11ee-ad79-04421acb877d.ics.old",
-      "eventCount": 11,
-      "archiveEventCount": 36,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/group/5b2b71f0-52d9-11ee-ad79-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "eventCount": 12,
+      "archiveEventCount": 47,
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -23059,7 +23074,8 @@
       "archivePath": "calendars/preco/groups/de1f65b2-0304-11ec-8be0-00259061e18b.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/group/de1f65b2-0304-11ec-8be0-00259061e18b?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "preco",
@@ -23170,8 +23186,7 @@
       "archivePath": "calendars/preco/groups/823c4405-a4d3-11f0-ad96-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/group/823c4405-a4d3-11f0-ad96-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -23604,7 +23619,8 @@
       "archivePath": "calendars/preco/groups/67162984-52d9-11ee-ad79-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/group/67162984-52d9-11ee-ad79-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "preco",
@@ -23741,10 +23757,9 @@
       "guid": "7cb628d0-816b-11ef-ad91-04421acb877d",
       "path": "calendars/preco/groups/7cb628d0-816b-11ef-ad91-04421acb877d.ics",
       "archivePath": "calendars/preco/groups/7cb628d0-816b-11ef-ad91-04421acb877d.ics.old",
-      "eventCount": 32,
-      "archiveEventCount": 8,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/group/7cb628d0-816b-11ef-ad91-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "eventCount": 0,
+      "archiveEventCount": 40,
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -23981,8 +23996,7 @@
       "archivePath": "calendars/preco/groups/88cfe2b0-8d22-11ef-ad91-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/group/88cfe2b0-8d22-11ef-ad91-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -24177,7 +24191,8 @@
       "archivePath": "calendars/preco/groups/21a0ef4d-3c0d-11ee-ad77-04421acb877d.ics.old",
       "eventCount": 13,
       "archiveEventCount": 181,
-      "status": "ok"
+      "status": "stale",
+      "error": "fetch failed"
     },
     {
       "institution": "preco",
@@ -24484,8 +24499,7 @@
       "archivePath": "calendars/preco/groups/7bedc434-a4d6-11f0-ad96-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 22,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/group/7bedc434-a4d6-11f0-ad96-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -24680,7 +24694,8 @@
       "archivePath": "calendars/preco/groups/f2e65252-0bc2-11f1-ad98-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 19,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/group/f2e65252-0bc2-11f1-ad98-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "preco",
@@ -24943,10 +24958,9 @@
       "guid": "99c85567-7966-11ee-ad7a-04421acb877d",
       "path": "calendars/preco/groups/99c85567-7966-11ee-ad7a-04421acb877d.ics",
       "archivePath": "calendars/preco/groups/99c85567-7966-11ee-ad7a-04421acb877d.ics.old",
-      "eventCount": 28,
-      "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/group/99c85567-7966-11ee-ad7a-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "eventCount": 0,
+      "archiveEventCount": 28,
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -25379,7 +25393,8 @@
       "archivePath": "calendars/preco/teachers/df17b325-5ee0-11ef-ad90-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/df17b325-5ee0-11ef-ad90-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "preco",
@@ -25392,8 +25407,7 @@
       "archivePath": "calendars/preco/teachers/7bedcf9e-049e-11ec-8be0-00259061e18b.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/7bedcf9e-049e-11ec-8be0-00259061e18b?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -25824,10 +25838,9 @@
       "guid": "4a931c49-5de5-11ef-ad90-04421acb877d",
       "path": "calendars/preco/teachers/4a931c49-5de5-11ef-ad90-04421acb877d.ics",
       "archivePath": "calendars/preco/teachers/4a931c49-5de5-11ef-ad90-04421acb877d.ics.old",
-      "eventCount": 15,
-      "archiveEventCount": 74,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/4a931c49-5de5-11ef-ad90-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "eventCount": 8,
+      "archiveEventCount": 89,
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -25842,6 +25855,20 @@
       "archiveEventCount": 63,
       "status": "stale",
       "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/988da24d-b0b6-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+    },
+    {
+      "institution": "preco",
+      "institutionName": "Колледж",
+      "type": "teacher",
+      "typeLabel": "Преподаватель",
+      "name": "Буренин Вячеслав Васильевич",
+      "guid": "fac339df-f938-11f1-ada4-04421acb877d",
+      "path": "calendars/preco/teachers/fac339df-f938-11f1-ada4-04421acb877d.ics",
+      "archivePath": "calendars/preco/teachers/fac339df-f938-11f1-ada4-04421acb877d.ics.old",
+      "eventCount": 0,
+      "archiveEventCount": 0,
+      "status": "error",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/fac339df-f938-11f1-ada4-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "preco",
@@ -26106,7 +26133,8 @@
       "archivePath": "calendars/preco/teachers/1e0fddbb-8fcf-11f0-ad96-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/1e0fddbb-8fcf-11f0-ad96-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "preco",
@@ -26259,8 +26287,7 @@
       "archivePath": "calendars/preco/teachers/04094f68-52c3-11ee-ad79-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/04094f68-52c3-11ee-ad79-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -26428,7 +26455,7 @@
       "eventCount": 0,
       "archiveEventCount": 42,
       "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/93a9a0b3-c2ce-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "error": "fetch failed"
     },
     {
       "institution": "preco",
@@ -26511,8 +26538,7 @@
       "archivePath": "calendars/preco/teachers/0a7462b4-52c3-11ee-ad79-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/0a7462b4-52c3-11ee-ad79-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -26652,7 +26678,7 @@
       "eventCount": 45,
       "archiveEventCount": 380,
       "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/1f87343b-819d-11f0-ad96-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "error": "fetch failed"
     },
     {
       "institution": "preco",
@@ -26691,10 +26717,9 @@
       "guid": "90576200-ac2f-11f1-ad9c-04421acb877d",
       "path": "calendars/preco/teachers/90576200-ac2f-11f1-ad9c-04421acb877d.ics",
       "archivePath": "calendars/preco/teachers/90576200-ac2f-11f1-ad9c-04421acb877d.ics.old",
-      "eventCount": 5,
-      "archiveEventCount": 29,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/90576200-ac2f-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "eventCount": 9,
+      "archiveEventCount": 34,
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -26833,7 +26858,8 @@
       "archivePath": "calendars/preco/teachers/df96fc21-b398-11ee-ad7f-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 11,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/df96fc21-b398-11ee-ad7f-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "preco",
@@ -26972,8 +26998,7 @@
       "archivePath": "calendars/preco/teachers/db89cef4-c2cb-11f1-ad9c-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 6,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/db89cef4-c2cb-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -27280,8 +27305,7 @@
       "archivePath": "calendars/preco/teachers/54fcbb38-4e03-11ee-ad78-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/54fcbb38-4e03-11ee-ad78-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -27518,7 +27542,8 @@
       "archivePath": "calendars/preco/teachers/336d6a03-0307-11ec-8be0-00259061e18b.ics.old",
       "eventCount": 26,
       "archiveEventCount": 100,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/336d6a03-0307-11ec-8be0-00259061e18b?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "preco",
@@ -27559,8 +27584,7 @@
       "archivePath": "calendars/preco/teachers/b572d1ae-b39d-11ee-ad7f-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/b572d1ae-b39d-11ee-ad7f-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -27728,7 +27752,7 @@
       "eventCount": 0,
       "archiveEventCount": 0,
       "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/f91a65a5-efad-11eb-b43c-ecf4bb0e5285?datebegin=16-12-2026&dateend=16-06-2027"
+      "error": "fetch failed"
     },
     {
       "institution": "preco",
@@ -27867,8 +27891,7 @@
       "archivePath": "calendars/preco/teachers/5a6e91b1-9ceb-11f0-ad96-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/5a6e91b1-9ceb-11f0-ad96-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -28161,8 +28184,7 @@
       "archivePath": "calendars/preco/teachers/44b24e79-52c3-11ee-ad79-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/44b24e79-52c3-11ee-ad79-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -28175,7 +28197,8 @@
       "archivePath": "calendars/preco/teachers/04f2f0ee-671e-11ee-ad79-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/04f2f0ee-671e-11ee-ad79-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "preco",
@@ -28189,7 +28212,7 @@
       "eventCount": 0,
       "archiveEventCount": 0,
       "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/32022826-a7eb-11ef-ad92-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "error": "fetch failed"
     },
     {
       "institution": "preco",
@@ -28468,8 +28491,7 @@
       "archivePath": "calendars/preco/teachers/53862cef-52c3-11ee-ad79-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/53862cef-52c3-11ee-ad79-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -28748,8 +28770,7 @@
       "archivePath": "calendars/preco/teachers/237b1bb0-4e04-11ee-ad78-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/237b1bb0-4e04-11ee-ad78-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -28874,7 +28895,8 @@
       "archivePath": "calendars/preco/teachers/10e66d9c-3cdc-11ee-ad77-04421acb877d.ics.old",
       "eventCount": 41,
       "archiveEventCount": 430,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/10e66d9c-3cdc-11ee-ad77-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "preco",
@@ -29041,8 +29063,7 @@
       "archivePath": "calendars/preco/teachers/743809cd-e6ee-11f1-ada0-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "error",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/743809cd-e6ee-11f1-ada0-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -29294,7 +29315,7 @@
       "eventCount": 8,
       "archiveEventCount": 52,
       "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/ad57b1c8-b896-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "error": "fetch failed"
     },
     {
       "institution": "preco",
@@ -29361,10 +29382,9 @@
       "guid": "8d107631-52c3-11ee-ad79-04421acb877d",
       "path": "calendars/preco/teachers/8d107631-52c3-11ee-ad79-04421acb877d.ics",
       "archivePath": "calendars/preco/teachers/8d107631-52c3-11ee-ad79-04421acb877d.ics.old",
-      "eventCount": 0,
+      "eventCount": 2,
       "archiveEventCount": 30,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/8d107631-52c3-11ee-ad79-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -29462,7 +29482,7 @@
       "eventCount": 10,
       "archiveEventCount": 195,
       "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/e6b4ea7a-7cec-11f0-ad96-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "error": "fetch failed"
     },
     {
       "institution": "preco",
@@ -29490,7 +29510,7 @@
       "eventCount": 34,
       "archiveEventCount": 96,
       "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/98ec84f0-7ceb-11f0-ad96-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "error": "fetch failed"
     },
     {
       "institution": "preco",
@@ -29504,7 +29524,7 @@
       "eventCount": 30,
       "archiveEventCount": 103,
       "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/cff3649e-0307-11ec-8be0-00259061e18b?datebegin=16-12-2026&dateend=16-06-2027"
+      "error": "fetch failed"
     },
     {
       "institution": "preco",
@@ -29518,7 +29538,7 @@
       "eventCount": 98,
       "archiveEventCount": 401,
       "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/a6823112-5fb0-11ef-ad90-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "error": "fetch failed"
     },
     {
       "institution": "preco",
@@ -29532,7 +29552,7 @@
       "eventCount": 3,
       "archiveEventCount": 140,
       "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/f65e1da5-dc67-11ef-ad92-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "error": "fetch failed"
     },
     {
       "institution": "preco",
@@ -29546,7 +29566,7 @@
       "eventCount": 15,
       "archiveEventCount": 12,
       "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/ebecd4e2-86ba-11ef-ad91-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "error": "fetch failed"
     },
     {
       "institution": "preco",
@@ -29560,7 +29580,7 @@
       "eventCount": 0,
       "archiveEventCount": 0,
       "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/4b477b3d-4e04-11ee-ad78-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "error": "fetch failed"
     },
     {
       "institution": "preco",
@@ -29574,7 +29594,7 @@
       "eventCount": 12,
       "archiveEventCount": 13,
       "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/f218344d-b398-11ee-ad7f-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "error": "fetch failed"
     },
     {
       "institution": "preco",
@@ -29588,7 +29608,7 @@
       "eventCount": 0,
       "archiveEventCount": 0,
       "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/3955b648-3cdd-11ee-ad77-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "error": "fetch failed"
     },
     {
       "institution": "preco",
@@ -29601,7 +29621,8 @@
       "archivePath": "calendars/preco/teachers/a94c360a-c2cd-11f1-ad9c-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 276,
-      "status": "ok"
+      "status": "stale",
+      "error": "fetch failed"
     },
     {
       "institution": "preco",
@@ -29613,9 +29634,8 @@
       "path": "calendars/preco/teachers/fffb9e6d-d871-11ef-ad92-04421acb877d.ics",
       "archivePath": "calendars/preco/teachers/fffb9e6d-d871-11ef-ad92-04421acb877d.ics.old",
       "eventCount": 5,
-      "archiveEventCount": 9,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/fffb9e6d-d871-11ef-ad92-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "archiveEventCount": 14,
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -29626,10 +29646,9 @@
       "guid": "395906f3-99db-11f0-ad96-04421acb877d",
       "path": "calendars/preco/teachers/395906f3-99db-11f0-ad96-04421acb877d.ics",
       "archivePath": "calendars/preco/teachers/395906f3-99db-11f0-ad96-04421acb877d.ics.old",
-      "eventCount": 37,
-      "archiveEventCount": 384,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/395906f3-99db-11f0-ad96-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "eventCount": 31,
+      "archiveEventCount": 391,
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -29642,8 +29661,7 @@
       "archivePath": "calendars/preco/teachers/530f37c3-4e04-11ee-ad78-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/530f37c3-4e04-11ee-ad78-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -29656,8 +29674,7 @@
       "archivePath": "calendars/preco/teachers/9eae2d61-8497-11f0-ad96-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/9eae2d61-8497-11f0-ad96-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -29670,8 +29687,7 @@
       "archivePath": "calendars/preco/teachers/43444d68-7ced-11f0-ad96-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/43444d68-7ced-11f0-ad96-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -29684,8 +29700,7 @@
       "archivePath": "calendars/preco/teachers/bd3ad46a-cc41-11f0-ad96-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/bd3ad46a-cc41-11f0-ad96-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -29698,8 +29713,7 @@
       "archivePath": "calendars/preco/teachers/94f9c0c6-52c3-11ee-ad79-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 12,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/94f9c0c6-52c3-11ee-ad79-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -29712,8 +29726,7 @@
       "archivePath": "calendars/preco/teachers/309ea6f1-adcc-11f1-ad9c-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 3,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/309ea6f1-adcc-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -29726,8 +29739,7 @@
       "archivePath": "calendars/preco/teachers/75c3a9ec-a24d-11ee-ad7e-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/75c3a9ec-a24d-11ee-ad7e-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -29740,8 +29752,7 @@
       "archivePath": "calendars/preco/teachers/82ce6040-f6ad-11f0-ad97-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/82ce6040-f6ad-11f0-ad97-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -29752,10 +29763,9 @@
       "guid": "26d5f196-b34f-11f1-ad9c-04421acb877d",
       "path": "calendars/preco/teachers/26d5f196-b34f-11f1-ad9c-04421acb877d.ics",
       "archivePath": "calendars/preco/teachers/26d5f196-b34f-11f1-ad9c-04421acb877d.ics.old",
-      "eventCount": 12,
-      "archiveEventCount": 86,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/26d5f196-b34f-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "eventCount": 7,
+      "archiveEventCount": 98,
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -29768,8 +29778,7 @@
       "archivePath": "calendars/preco/teachers/6a750d3e-48b9-11ee-ad78-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/6a750d3e-48b9-11ee-ad78-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -29780,10 +29789,9 @@
       "guid": "776b97a6-e27b-11f1-ada0-04421acb877d",
       "path": "calendars/preco/teachers/776b97a6-e27b-11f1-ada0-04421acb877d.ics",
       "archivePath": "calendars/preco/teachers/776b97a6-e27b-11f1-ada0-04421acb877d.ics.old",
-      "eventCount": 2,
-      "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/776b97a6-e27b-11f1-ada0-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "eventCount": 0,
+      "archiveEventCount": 2,
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -29796,8 +29804,7 @@
       "archivePath": "calendars/preco/teachers/1f51a3e4-3ce7-11ee-ad77-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/1f51a3e4-3ce7-11ee-ad77-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -29934,10 +29941,9 @@
       "guid": "a5a0c2bc-22d5-11ed-ad61-04421acb877d",
       "path": "calendars/preco/teachers/a5a0c2bc-22d5-11ed-ad61-04421acb877d.ics",
       "archivePath": "calendars/preco/teachers/a5a0c2bc-22d5-11ed-ad61-04421acb877d.ics.old",
-      "eventCount": 73,
-      "archiveEventCount": 384,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/a5a0c2bc-22d5-11ed-ad61-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "eventCount": 39,
+      "archiveEventCount": 418,
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -29993,7 +29999,7 @@
       "eventCount": 48,
       "archiveEventCount": 103,
       "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/f91a65b5-efad-11eb-b43c-ecf4bb0e5285?datebegin=16-12-2026&dateend=16-06-2027"
+      "error": "fetch failed"
     },
     {
       "institution": "preco",
@@ -30076,8 +30082,7 @@
       "archivePath": "calendars/preco/teachers/86c7b842-bca9-11f1-ad9c-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 2,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/86c7b842-bca9-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -30091,7 +30096,7 @@
       "eventCount": 4,
       "archiveEventCount": 32,
       "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/5fceb09c-4e04-11ee-ad78-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "error": "fetch failed"
     },
     {
       "institution": "preco",
@@ -30105,7 +30110,7 @@
       "eventCount": 0,
       "archiveEventCount": 0,
       "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/b4980f4a-928a-11ef-ad91-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "error": "fetch failed"
     },
     {
       "institution": "preco",
@@ -30244,8 +30249,7 @@
       "archivePath": "calendars/preco/teachers/15924a36-b39e-11ee-ad7f-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/15924a36-b39e-11ee-ad7f-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -30328,7 +30332,8 @@
       "archivePath": "calendars/preco/teachers/2b3faba9-7d7f-11f0-ad96-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/2b3faba9-7d7f-11f0-ad96-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "preco",
@@ -30356,7 +30361,7 @@
       "eventCount": 0,
       "archiveEventCount": 0,
       "status": "stale",
-      "error": "fetch failed"
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/343cc010-8080-11ef-ad91-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "preco",
@@ -30383,8 +30388,7 @@
       "archivePath": "calendars/preco/teachers/ae29d025-3cef-11ee-ad78-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/ae29d025-3cef-11ee-ad78-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -30535,10 +30539,9 @@
       "guid": "8d3c0430-849f-11f0-ad96-04421acb877d",
       "path": "calendars/preco/teachers/8d3c0430-849f-11f0-ad96-04421acb877d.ics",
       "archivePath": "calendars/preco/teachers/8d3c0430-849f-11f0-ad96-04421acb877d.ics.old",
-      "eventCount": 17,
-      "archiveEventCount": 67,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/8d3c0430-849f-11f0-ad96-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "eventCount": 9,
+      "archiveEventCount": 75,
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -30675,10 +30678,9 @@
       "guid": "a16e990a-72e9-11ee-ad7a-04421acb877d",
       "path": "calendars/preco/teachers/a16e990a-72e9-11ee-ad7a-04421acb877d.ics",
       "archivePath": "calendars/preco/teachers/a16e990a-72e9-11ee-ad7a-04421acb877d.ics.old",
-      "eventCount": 0,
+      "eventCount": 1,
       "archiveEventCount": 26,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/a16e990a-72e9-11ee-ad7a-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -30790,7 +30792,7 @@
       "eventCount": 4,
       "archiveEventCount": 63,
       "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/e632b7ad-6dfc-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "error": "fetch failed"
     },
     {
       "institution": "preco",
@@ -30831,8 +30833,7 @@
       "archivePath": "calendars/preco/teachers/ca016f1c-f9f2-11ec-ad59-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/ca016f1c-f9f2-11ec-ad59-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -30874,7 +30875,7 @@
       "eventCount": 0,
       "archiveEventCount": 17,
       "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/bcd58d72-9874-11f0-ad96-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "error": "fetch failed"
     },
     {
       "institution": "preco",
@@ -30888,7 +30889,7 @@
       "eventCount": 0,
       "archiveEventCount": 0,
       "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/b08bacd0-b4ef-11ee-ad7f-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "error": "fetch failed"
     },
     {
       "institution": "preco",
@@ -30901,7 +30902,8 @@
       "archivePath": "calendars/preco/teachers/69933068-6e76-11ee-ad7a-04421acb877d.ics.old",
       "eventCount": 41,
       "archiveEventCount": 69,
-      "status": "ok"
+      "status": "stale",
+      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/69933068-6e76-11ee-ad7a-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
     },
     {
       "institution": "preco",
@@ -30998,8 +31000,7 @@
       "archivePath": "calendars/preco/teachers/c7788733-a847-11f1-ad9c-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 2,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/c7788733-a847-11f1-ad9c-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
@@ -31096,8 +31097,7 @@
       "archivePath": "calendars/preco/teachers/f2c58197-52c3-11ee-ad79-04421acb877d.ics.old",
       "eventCount": 0,
       "archiveEventCount": 0,
-      "status": "stale",
-      "error": "429 Too Many Requests: https://rasp.ural-campus.ru/api/schedule/college/teacher/f2c58197-52c3-11ee-ad79-04421acb877d?datebegin=16-12-2026&dateend=16-06-2027"
+      "status": "ok"
     },
     {
       "institution": "preco",
