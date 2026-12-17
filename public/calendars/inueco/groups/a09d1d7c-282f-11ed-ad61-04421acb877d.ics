@@ -17,4 +17,43 @@ TZNAME:+05
 DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:346febc82f516cb33f5fe6133d2470e3@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261217T171000
+DTEND;TZID=Asia/Yekaterinburg:20261217T182000
+SUMMARY:Строительные материалы (Лекция)
+LOCATION:ауд. 213\, Кожзаводская 1
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: СЗ-201/07\nПара: 6 пара\nДополните
+ льно: Радаев Е.В.\nURALCAMPUS_SYNC_ID:346febc82f516cb33f5fe61
+ 33d2470e3\nURALCAMPUS_SOURCE:inueco:group:a09d1d7c-282f-11ed-ad61-04421ac
+ b877d
+END:VEVENT
+BEGIN:VEVENT
+UID:a1e00385e3cf5fa43aca0920cca0225a@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261217T183000
+DTEND;TZID=Asia/Yekaterinburg:20261217T194000
+SUMMARY:Строительные материалы (Лекция)
+LOCATION:ауд. 213\, Кожзаводская 1
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: СЗ-201/07\nПара: 7 пара\nДополните
+ льно: Радаев Е.В.\nURALCAMPUS_SYNC_ID:a1e00385e3cf5fa43aca092
+ 0cca0225a\nURALCAMPUS_SOURCE:inueco:group:a09d1d7c-282f-11ed-ad61-04421ac
+ b877d
+END:VEVENT
+BEGIN:VEVENT
+UID:a53ed89257f147fa593b3f62d1c0679e@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261217T195000
+DTEND;TZID=Asia/Yekaterinburg:20261217T205000
+SUMMARY:Строительные материалы (Практика)
+LOCATION:ауд. 213\, Кожзаводская 1
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: СЗ-201/07\nПара: 8 пара\nДополните
+ льно: Радаев Е.В.\nURALCAMPUS_SYNC_ID:a53ed89257f147fa593b3f6
+ 2d1c0679e\nURALCAMPUS_SOURCE:inueco:group:a09d1d7c-282f-11ed-ad61-04421ac
+ b877d
+END:VEVENT
 END:VCALENDAR
