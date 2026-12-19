@@ -18,29 +18,55 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5eff5ea0e77d4dae665670801ac4fb13@uralcampus-calendar-pages
+UID:a77ea080856bcc1e4d798a83ba462181@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261205T170000
-DTEND;TZID=Asia/Yekaterinburg:20261205T181000
-SUMMARY:История России (Лекция)
+DTSTART;TZID=Asia/Yekaterinburg:20261219T152000
+DTEND;TZID=Asia/Yekaterinburg:20261219T165000
+SUMMARY:Высшая математика (Практика)
+LOCATION:ауд. 0
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: СЗ-101/12а\nПара: 5 пара\nДополнит
+ ельно: Добротворская Т.В.\nURALCAMPUS_SYNC_ID:a77ea08
+ 0856bcc1e4d798a83ba462181\nURALCAMPUS_SOURCE:inueco:group:e5420dd2-65e4-1
+ 1ef-ad90-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:d972a2eb776888d18d3bbb5a3449f1cb@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261219T170000
+DTEND;TZID=Asia/Yekaterinburg:20261219T181000
+SUMMARY:Высшая математика (Практика)
 LOCATION:ауд. 0
 DESCRIPTION:Источник: Урал Кампус (Университе
  т)\nГруппа: СЗ-101/12а\nПара: 6 пара\nДополнит
- ельно: Тейтельбаум Е.Г.\nURALCAMPUS_SYNC_ID:5eff5ea0e77
- d4dae665670801ac4fb13\nURALCAMPUS_SOURCE:inueco:group:e5420dd2-65e4-11ef-
+ ельно: Добротворская Т.В.\nURALCAMPUS_SYNC_ID:d972a2e
+ b776888d18d3bbb5a3449f1cb\nURALCAMPUS_SOURCE:inueco:group:e5420dd2-65e4-1
+ 1ef-ad90-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:7e5db43b17416ffb8b8e4c402ec6591f@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261221T171000
+DTEND;TZID=Asia/Yekaterinburg:20261221T182000
+SUMMARY:Философия (Практика)
+LOCATION:ауд. 0
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: СЗ-101/12а\nПара: 6 пара\nДополнит
+ ельно: Тейтельбаум Е.Г.\nURALCAMPUS_SYNC_ID:7e5db43b174
+ 16ffb8b8e4c402ec6591f\nURALCAMPUS_SOURCE:inueco:group:e5420dd2-65e4-11ef-
  ad90-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:b8e15a14999c554cf890c00a34f2b629@uralcampus-calendar-pages
+UID:ffec3d6ee69f5a7e7adf9927a93c7499@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261205T182000
-DTEND;TZID=Asia/Yekaterinburg:20261205T193000
-SUMMARY:История России (Лекция)
+DTSTART;TZID=Asia/Yekaterinburg:20261221T183000
+DTEND;TZID=Asia/Yekaterinburg:20261221T194000
+SUMMARY:Философия (Практика)
 LOCATION:ауд. 0
 DESCRIPTION:Источник: Урал Кампус (Университе
  т)\nГруппа: СЗ-101/12а\nПара: 7 пара\nДополнит
- ельно: Тейтельбаум Е.Г.\nURALCAMPUS_SYNC_ID:b8e15a14999
- c554cf890c00a34f2b629\nURALCAMPUS_SOURCE:inueco:group:e5420dd2-65e4-11ef-
+ ельно: Тейтельбаум Е.Г.\nURALCAMPUS_SYNC_ID:ffec3d6ee69
+ f5a7e7adf9927a93c7499\nURALCAMPUS_SOURCE:inueco:group:e5420dd2-65e4-11ef-
  ad90-04421acb877d
 END:VEVENT
 END:VCALENDAR
