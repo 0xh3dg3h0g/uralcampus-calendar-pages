@@ -18,101 +18,137 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:88a409d5d2d383db34e695c47d52e889@uralcampus-calendar-pages
+UID:c68027fa1ec0579249851d93aaedaf10@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261217T153000
-DTEND;TZID=Asia/Yekaterinburg:20261217T170000
+DTSTART;TZID=Asia/Yekaterinburg:20261221T183000
+DTEND;TZID=Asia/Yekaterinburg:20261221T194000
 SUMMARY:Теоретические основы электротехник
  и (Практика)
-LOCATION:ауд. 203
+LOCATION:ауд. 208\, Комсомольский проспект 113А
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: ЭЛЗу-201/07б\nПара: 7 пара\nДополн
+ ительно: Епишков Е. Н.\nURALCAMPUS_SYNC_ID:c68027fa1ec057
+ 9249851d93aaedaf10\nURALCAMPUS_SOURCE:inueco:group:a69534dd-282f-11ed-ad6
+ 1-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:a01002836fb221a1bf2a89544b2f8d2f@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261221T195000
+DTEND;TZID=Asia/Yekaterinburg:20261221T205000
+SUMMARY:Теоретические основы электротехник
+ и (Практика)
+LOCATION:ауд. 208\, Комсомольский проспект 113А
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: ЭЛЗу-201/07б\nПара: 8 пара\nДополн
+ ительно: Епишков Е. Н.\nURALCAMPUS_SYNC_ID:a01002836fb221
+ a1bf2a89544b2f8d2f\nURALCAMPUS_SOURCE:inueco:group:a69534dd-282f-11ed-ad6
+ 1-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:4b881d761a7a6db479e6993b22749b06@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261222T153000
+DTEND;TZID=Asia/Yekaterinburg:20261222T170000
+SUMMARY:Высшая математика (Экзамен)
+LOCATION:ауд. 322\, Комсомольский проспект 113А
 DESCRIPTION:Источник: Урал Кампус (Университе
  т)\nГруппа: ЭЛЗу-201/07б\nПара: 5 пара\nДополн
- ительно: Епишков Е. Н.\nURALCAMPUS_SYNC_ID:88a409d5d2d383
- db34e695c47d52e889\nURALCAMPUS_SOURCE:inueco:group:a69534dd-282f-11ed-ad6
+ ительно: Добротворская Т.В.\nURALCAMPUS_SYNC_ID:4b8
+ 81d761a7a6db479e6993b22749b06\nURALCAMPUS_SOURCE:inueco:group:a69534dd-28
+ 2f-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:30598605bd5bfcdfb05564f1db7ba3b2@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261223T120000
+DTEND;TZID=Asia/Yekaterinburg:20261223T133000
+SUMMARY:Физика (Лекция)
+LOCATION:ауд. 203
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: ЭЛЗу-201/07б\nПара: 3 пара\nДополн
+ ительно: Епишков Е. Н.\nURALCAMPUS_SYNC_ID:30598605bd5bfc
+ dfb05564f1db7ba3b2\nURALCAMPUS_SOURCE:inueco:group:a69534dd-282f-11ed-ad6
  1-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:657f15d385377931c2f37b558162258a@uralcampus-calendar-pages
+UID:60772704579f732d520afbeef8e33e57@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261217T171000
-DTEND;TZID=Asia/Yekaterinburg:20261217T182000
+DTSTART;TZID=Asia/Yekaterinburg:20261223T135000
+DTEND;TZID=Asia/Yekaterinburg:20261223T152000
+SUMMARY:Физика (Лекция)
+LOCATION:ауд. 203
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: ЭЛЗу-201/07б\nПара: 4 пара\nДополн
+ ительно: Епишков Е. Н.\nURALCAMPUS_SYNC_ID:60772704579f73
+ 2d520afbeef8e33e57\nURALCAMPUS_SOURCE:inueco:group:a69534dd-282f-11ed-ad6
+ 1-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:ecd7a9a528e6f38c034a26e47e62f9e7@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261223T153000
+DTEND;TZID=Asia/Yekaterinburg:20261223T170000
+SUMMARY:Электротехническое и конструкционн
+ ое материаловедение (Экзамен)
+LOCATION:ауд. 0
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: ЭЛЗу-201/07б\nПара: 5 пара\nДополн
+ ительно: Пономарева О.А.\nURALCAMPUS_SYNC_ID:ecd7a9a52
+ 8e6f38c034a26e47e62f9e7\nURALCAMPUS_SOURCE:inueco:group:a69534dd-282f-11e
+ d-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:c05c856909872695465ee7f750be5dd6@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261224T083000
+DTEND;TZID=Asia/Yekaterinburg:20261224T100000
+SUMMARY:Физика (Практика)
+LOCATION:ауд. 203
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: ЭЛЗу-201/07б\nПара: 1 пара\nДополн
+ ительно: Епишков Е. Н.\nURALCAMPUS_SYNC_ID:c05c8569098726
+ 95465ee7f750be5dd6\nURALCAMPUS_SOURCE:inueco:group:a69534dd-282f-11ed-ad6
+ 1-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:d78197b95b9fb0cbf5bbe20f1a38ff24@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261224T101000
+DTEND;TZID=Asia/Yekaterinburg:20261224T114000
+SUMMARY:Физика (Практика)
+LOCATION:ауд. 203
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: ЭЛЗу-201/07б\nПара: 2 пара\nДополн
+ ительно: Епишков Е. Н.\nURALCAMPUS_SYNC_ID:d78197b95b9fb0
+ cbf5bbe20f1a38ff24\nURALCAMPUS_SOURCE:inueco:group:a69534dd-282f-11ed-ad6
+ 1-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:716ca59698b5860ec1b01a566cb3afcd@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T171000
+DTEND;TZID=Asia/Yekaterinburg:20261225T182000
 SUMMARY:Теоретические основы электротехник
- и (Практика)
+ и (Зачет)
 LOCATION:ауд. 203
 DESCRIPTION:Источник: Урал Кампус (Университе
  т)\nГруппа: ЭЛЗу-201/07б\nПара: 6 пара\nДополн
- ительно: Епишков Е. Н.\nURALCAMPUS_SYNC_ID:657f15d3853779
- 31c2f37b558162258a\nURALCAMPUS_SOURCE:inueco:group:a69534dd-282f-11ed-ad6
+ ительно: Епишков Е. Н.\nURALCAMPUS_SYNC_ID:716ca59698b586
+ 0ec1b01a566cb3afcd\nURALCAMPUS_SOURCE:inueco:group:a69534dd-282f-11ed-ad6
  1-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:0fa3eeabd6c7d527832df959a52de7e9@uralcampus-calendar-pages
+UID:17cb475e0e6284da26547ed81cffd9e9@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261218T183000
-DTEND;TZID=Asia/Yekaterinburg:20261218T194000
-SUMMARY:Электротехническое и конструкционн
- ое материаловедение (Практика)
-LOCATION:ауд. 0
-DESCRIPTION:Источник: Урал Кампус (Университе
- т)\nГруппа: ЭЛЗу-201/07б\nПара: 7 пара\nДополн
- ительно: Пономарева О.А.\nURALCAMPUS_SYNC_ID:0fa3eeabd
- 6c7d527832df959a52de7e9\nURALCAMPUS_SOURCE:inueco:group:a69534dd-282f-11e
- d-ad61-04421acb877d
-END:VEVENT
-BEGIN:VEVENT
-UID:b66e7596ea6448fc34edb1ecc19f149e@uralcampus-calendar-pages
-DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261218T195000
-DTEND;TZID=Asia/Yekaterinburg:20261218T205000
-SUMMARY:Электротехническое и конструкционн
- ое материаловедение (Практика)
-LOCATION:ауд. 0
-DESCRIPTION:Источник: Урал Кампус (Университе
- т)\nГруппа: ЭЛЗу-201/07б\nПара: 8 пара\nДополн
- ительно: Пономарева О.А.\nURALCAMPUS_SYNC_ID:b66e7596e
- a6448fc34edb1ecc19f149e\nURALCAMPUS_SOURCE:inueco:group:a69534dd-282f-11e
- d-ad61-04421acb877d
-END:VEVENT
-BEGIN:VEVENT
-UID:a2b21aa9afd99275eac490f1beffff35@uralcampus-calendar-pages
-DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261219T170000
-DTEND;TZID=Asia/Yekaterinburg:20261219T181000
-SUMMARY:Электрические и электронные аппара
- ты (Практика)
-LOCATION:ауд. 203
-DESCRIPTION:Источник: Урал Кампус (Университе
- т)\nГруппа: ЭЛЗу-201/07б\nПара: 6 пара\nДополн
- ительно: Гусейнов Р.Т.\nURALCAMPUS_SYNC_ID:a2b21aa9afd99
- 275eac490f1beffff35\nURALCAMPUS_SOURCE:inueco:group:a69534dd-282f-11ed-ad
- 61-04421acb877d
-END:VEVENT
-BEGIN:VEVENT
-UID:e607500d9b0bd7106f3086e5b5bf0e2b@uralcampus-calendar-pages
-DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261219T182000
-DTEND;TZID=Asia/Yekaterinburg:20261219T193000
-SUMMARY:Электрические и электронные аппара
- ты (Практика)
+DTSTART;TZID=Asia/Yekaterinburg:20261225T183000
+DTEND;TZID=Asia/Yekaterinburg:20261225T194000
+SUMMARY:Физика (Экзамен)
 LOCATION:ауд. 203
 DESCRIPTION:Источник: Урал Кампус (Университе
  т)\nГруппа: ЭЛЗу-201/07б\nПара: 7 пара\nДополн
- ительно: Гусейнов Р.Т.\nURALCAMPUS_SYNC_ID:e607500d9b0bd
- 7106f3086e5b5bf0e2b\nURALCAMPUS_SOURCE:inueco:group:a69534dd-282f-11ed-ad
- 61-04421acb877d
-END:VEVENT
-BEGIN:VEVENT
-UID:c381bce112aa820c9aef42ba38343053@uralcampus-calendar-pages
-DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261219T194000
-DTEND;TZID=Asia/Yekaterinburg:20261219T205000
-SUMMARY:Электрические и электронные аппара
- ты (Зачет)
-LOCATION:ауд. 203
-DESCRIPTION:Источник: Урал Кампус (Университе
- т)\nГруппа: ЭЛЗу-201/07б\nПара: 8 пара\nДополн
- ительно: Гусейнов Р.Т.\nURALCAMPUS_SYNC_ID:c381bce112aa8
- 20c9aef42ba38343053\nURALCAMPUS_SOURCE:inueco:group:a69534dd-282f-11ed-ad
- 61-04421acb877d
+ ительно: Епишков Е. Н.\nURALCAMPUS_SYNC_ID:17cb475e0e6284
+ da26547ed81cffd9e9\nURALCAMPUS_SOURCE:inueco:group:a69534dd-282f-11ed-ad6
+ 1-04421acb877d
 END:VEVENT
 END:VCALENDAR

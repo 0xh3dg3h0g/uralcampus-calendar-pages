@@ -18,27 +18,40 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4736811972df3d34649922d2720d1875@uralcampus-calendar-pages
+UID:56bce384705de5a5f3b304d6980955d9@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261123T083000
-DTEND;TZID=Asia/Yekaterinburg:20261123T100000
-SUMMARY:Информатика (Аудиторные занятия)
-LOCATION:ауд. 9\, Новый Уренгой
+DTSTART;TZID=Asia/Yekaterinburg:20261221T120000
+DTEND;TZID=Asia/Yekaterinburg:20261221T133000
+SUMMARY:Математика (Аудиторные занятия)
+LOCATION:ауд. 2а\, Новый Уренгой
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
- уппа: Ю-168\nПара: 1 пара\nДополнительно: Ма
- лышева С.И.\nURALCAMPUS_SYNC_ID:4736811972df3d34649922d2720d1875\
+ уппа: Ю-168\nПара: 3 пара\nДополнительно: Си
+ тников П.В.\nURALCAMPUS_SYNC_ID:56bce384705de5a5f3b304d6980955d9\
  nURALCAMPUS_SOURCE:preco:group:3dcd44dd-4e07-11ee-ad78-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:388014846b68254ffa848b660f336f72@uralcampus-calendar-pages
+UID:beb14b16fb85d7cbbd6b60eec44beafe@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261123T101000
-DTEND;TZID=Asia/Yekaterinburg:20261123T114000
-SUMMARY:География (Аудиторные занятия)
-LOCATION:ауд. 4а\, Новый Уренгой
+DTSTART;TZID=Asia/Yekaterinburg:20261221T135000
+DTEND;TZID=Asia/Yekaterinburg:20261221T152000
+SUMMARY:Литература (Аудиторные занятия)
+LOCATION:ауд. 8\, Новый Уренгой
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
- уппа: Ю-168\nПара: 2 пара\nДополнительно: Лу
- кманова С.В.\nURALCAMPUS_SYNC_ID:388014846b68254ffa848b660f336f7
- 2\nURALCAMPUS_SOURCE:preco:group:3dcd44dd-4e07-11ee-ad78-04421acb877d
+ уппа: Ю-168\nПара: 4 пара\nДополнительно: Ин
+ дирбаева Э. А.\nURALCAMPUS_SYNC_ID:beb14b16fb85d7cbbd6b60eec44b
+ eafe\nURALCAMPUS_SOURCE:preco:group:3dcd44dd-4e07-11ee-ad78-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:9c34726914038be5b166e3471e59e81e@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261221T153000
+DTEND;TZID=Asia/Yekaterinburg:20261221T170000
+SUMMARY:Основы безопасности и защиты Родины
+  (Аудиторные занятия)
+LOCATION:ауд. 7\, Новый Уренгой
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: Ю-168\nПара: 5 пара\nДополнительно: Ту
+ куева Е.В.\nURALCAMPUS_SYNC_ID:9c34726914038be5b166e3471e59e81e\nU
+ RALCAMPUS_SOURCE:preco:group:3dcd44dd-4e07-11ee-ad78-04421acb877d
 END:VEVENT
 END:VCALENDAR
