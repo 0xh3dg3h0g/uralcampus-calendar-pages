@@ -19,16 +19,55 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8d0d02776de261a0647654ba0042598b@uralcampus-calendar-pages
+UID:f1ed0685064ec2eb894ab0c219fae18e@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261120T135000
-DTEND;TZID=Asia/Yekaterinburg:20261120T152000
-SUMMARY:Иностранный язык (Практика)
-LOCATION:ауд. 215\, Комсомольский проспект 113А
+DTSTART;TZID=Asia/Yekaterinburg:20261221T083000
+DTEND;TZID=Asia/Yekaterinburg:20261221T100000
+SUMMARY:Иностранный язык (Экзамен)
+LOCATION:ауд. 217\, Комсомольский проспект 113А
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nПреподаватель: Денисова Ирина Владим
+ ировна\nПара: 1 пара\nДополнительно: СПД-11
+ 2\nURALCAMPUS_SYNC_ID:f1ed0685064ec2eb894ab0c219fae18e\nURALCAMPUS_SOURCE
+ :inueco:teacher:a4651e57-22ac-11ed-9504-001e679d7828
+END:VEVENT
+BEGIN:VEVENT
+UID:60175e658e3231220d969aa9c8976b45@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261221T101000
+DTEND;TZID=Asia/Yekaterinburg:20261221T114000
+SUMMARY:Иностранный язык (Экзамен)
+LOCATION:ауд. 217\, Комсомольский проспект 113А
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nПреподаватель: Денисова Ирина Владим
+ ировна\nПара: 2 пара\nДополнительно: СПД-11
+ 2\nURALCAMPUS_SYNC_ID:60175e658e3231220d969aa9c8976b45\nURALCAMPUS_SOURCE
+ :inueco:teacher:a4651e57-22ac-11ed-9504-001e679d7828
+END:VEVENT
+BEGIN:VEVENT
+UID:aabb7404fbba8f87da5058515500d39a@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261221T120000
+DTEND;TZID=Asia/Yekaterinburg:20261221T133000
+SUMMARY:Иностранный язык (Экзамен)
+LOCATION:ауд. 217\, Комсомольский проспект 113А
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nПреподаватель: Денисова Ирина Владим
+ ировна\nПара: 3 пара\nДополнительно: Л-111\nU
+ RALCAMPUS_SYNC_ID:aabb7404fbba8f87da5058515500d39a\nURALCAMPUS_SOURCE:inu
+ eco:teacher:a4651e57-22ac-11ed-9504-001e679d7828
+END:VEVENT
+BEGIN:VEVENT
+UID:0f51fc1c6c445329f41df99b062b3387@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261221T135000
+DTEND;TZID=Asia/Yekaterinburg:20261221T152000
+SUMMARY:Иностранный язык (Экзамен)
+LOCATION:ауд. 217\, Комсомольский проспект 113А
 DESCRIPTION:Источник: Урал Кампус (Университе
  т)\nПреподаватель: Денисова Ирина Владим
  ировна\nПара: 4 пара\nДополнительно: Л-111\nU
- RALCAMPUS_SYNC_ID:8d0d02776de261a0647654ba0042598b\nURALCAMPUS_SOURCE:inu
+ RALCAMPUS_SYNC_ID:0f51fc1c6c445329f41df99b062b3387\nURALCAMPUS_SOURCE:inu
  eco:teacher:a4651e57-22ac-11ed-9504-001e679d7828
 END:VEVENT
 END:VCALENDAR
