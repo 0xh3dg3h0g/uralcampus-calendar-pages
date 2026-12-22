@@ -18,34 +18,6 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:96a937000763eb62299910097fdb15e9@uralcampus-calendar-pages
-DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261221T183000
-DTEND;TZID=Asia/Yekaterinburg:20261221T194000
-SUMMARY:Архитектурное проектирование (базо
- вое) (Лекция)
-LOCATION:ауд. 201\, Кожзаводская 1
-DESCRIPTION:Источник: Урал Кампус (Университе
- т)\nГруппа: АЗ-101\nПара: 7 пара\nДополнитель
- но: Ушакова Е.А.\nURALCAMPUS_SYNC_ID:96a937000763eb62299910097
- fdb15e9\nURALCAMPUS_SOURCE:inueco:group:9ae7f8cb-282f-11ed-ad61-04421acb8
- 77d
-END:VEVENT
-BEGIN:VEVENT
-UID:db8bb2f2c5658c6259c8378b1ca0b38b@uralcampus-calendar-pages
-DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261221T195000
-DTEND;TZID=Asia/Yekaterinburg:20261221T205000
-SUMMARY:Архитектурное проектирование (базо
- вое) (Лекция)
-LOCATION:ауд. 201\, Кожзаводская 1
-DESCRIPTION:Источник: Урал Кампус (Университе
- т)\nГруппа: АЗ-101\nПара: 8 пара\nДополнитель
- но: Ушакова Е.А.\nURALCAMPUS_SYNC_ID:db8bb2f2c5658c6259c8378b1
- ca0b38b\nURALCAMPUS_SOURCE:inueco:group:9ae7f8cb-282f-11ed-ad61-04421acb8
- 77d
-END:VEVENT
-BEGIN:VEVENT
 UID:8ccf54022695001fcab1d67f2232fd5a@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261226T101000
@@ -86,5 +58,33 @@ DESCRIPTION:Источник: Урал Кампус (Университе
  но: Васильев С. А.\nURALCAMPUS_SYNC_ID:9a99bd1c6b391340039b4b
  b10829612a\nURALCAMPUS_SOURCE:inueco:group:9ae7f8cb-282f-11ed-ad61-04421a
  cb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:9b675fa90e42391378abb3da64c1b6a5@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261228T183000
+DTEND;TZID=Asia/Yekaterinburg:20261228T194000
+SUMMARY:Архитектурное проектирование (базо
+ вое) (Практика)
+LOCATION:ауд. 201\, Кожзаводская 1
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: АЗ-101\nПара: 7 пара\nДополнитель
+ но: Ушакова Е.А.\nURALCAMPUS_SYNC_ID:9b675fa90e42391378abb3da6
+ 4c1b6a5\nURALCAMPUS_SOURCE:inueco:group:9ae7f8cb-282f-11ed-ad61-04421acb8
+ 77d
+END:VEVENT
+BEGIN:VEVENT
+UID:14085822eac523eaafea21651f92fa73@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261228T195000
+DTEND;TZID=Asia/Yekaterinburg:20261228T205000
+SUMMARY:Архитектурное проектирование (базо
+ вое) (Практика)
+LOCATION:ауд. 201\, Кожзаводская 1
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: АЗ-101\nПара: 8 пара\nДополнитель
+ но: Ушакова Е.А.\nURALCAMPUS_SYNC_ID:14085822eac523eaafea21651
+ f92fa73\nURALCAMPUS_SOURCE:inueco:group:9ae7f8cb-282f-11ed-ad61-04421acb8
+ 77d
 END:VEVENT
 END:VCALENDAR
