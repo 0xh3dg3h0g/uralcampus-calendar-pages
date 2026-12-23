@@ -19,39 +19,49 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f5f9a160c458cd36751d5fdf7052bfef@uralcampus-calendar-pages
+UID:0db124e83211be369a1cd017ccba316c@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261126T171000
-DTEND;TZID=Asia/Yekaterinburg:20261126T182000
-SUMMARY:Государственное и муниципальное уп
- равление (Практика)
-LOCATION:ауд. 311\, Комсомольский проспект 113А
+DTSTART;TZID=Asia/Yekaterinburg:20261224T153000
+DTEND;TZID=Asia/Yekaterinburg:20261224T170000
+SUMMARY:Управление проектами (Практика)
+LOCATION:ауд. 312\, Комсомольский проспект 113А
 DESCRIPTION:Источник: Урал Кампус (Университе
  т)\nПреподаватель: Орлов Павел Алексееви
- ч\nПара: 6 пара\nДополнительно: ГМУЗ-201/01\, 
- ГМУЗ-201/02\, ГМУЗ-201/03\, ГМУЗ-201/04\, ГМУЗ-201/04а\,
-  ГМУЗ-201/05а\, ГМУЗ-201/06\, ГМУЗ-201/07\, ГМУЗ-201/07
- б\, ГМУЗ-201/08\, ГМУЗ-201/11\, ГМУЗ-201/12\, ГМУЗ-201/1
- 2а\, ГМУЗ-201/13\, ГМУЗ-201/13а\, ГМУЗД-201\nURALCAMPUS_SY
- NC_ID:f5f9a160c458cd36751d5fdf7052bfef\nURALCAMPUS_SOURCE:inueco:teacher:
- 49a9546d-de0a-11ef-ad92-04421acb877d
+ ч\nПара: 5 пара\nДополнительно: ГМУЗм-201/02\,
+  ГМУЗм-201/03\, ГМУЗм-201/05\, ГМУЗм-201/06\, ГМУЗм-2
+ 01/07\, ГМУЗм-201/07а\, ГМУЗм-201/07б\, ГМУЗм-201/08\, 
+ ГМУЗм-201/12\, ГМУЗм-201/13\, ГМУЗм-201/16\nURALCAMPUS_SYN
+ C_ID:0db124e83211be369a1cd017ccba316c\nURALCAMPUS_SOURCE:inueco:teacher:4
+ 9a9546d-de0a-11ef-ad92-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:6f0c2a6c710df98a119f759a7b7692e3@uralcampus-calendar-pages
+UID:9ee424e0169d92c6895b6063a9c063eb@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261126T183000
-DTEND;TZID=Asia/Yekaterinburg:20261126T194000
-SUMMARY:Государственное и муниципальное уп
- равление (Практика)
-LOCATION:ауд. 311\, Комсомольский проспект 113А
+DTSTART;TZID=Asia/Yekaterinburg:20261224T171000
+DTEND;TZID=Asia/Yekaterinburg:20261224T182000
+SUMMARY:Управление проектами (Зачет)
+LOCATION:ауд. 312\, Комсомольский проспект 113А
 DESCRIPTION:Источник: Урал Кампус (Университе
  т)\nПреподаватель: Орлов Павел Алексееви
- ч\nПара: 7 пара\nДополнительно: ГМУЗ-201/01\, 
- ГМУЗ-201/02\, ГМУЗ-201/03\, ГМУЗ-201/04\, ГМУЗ-201/04а\,
-  ГМУЗ-201/05а\, ГМУЗ-201/06\, ГМУЗ-201/07\, ГМУЗ-201/07
- б\, ГМУЗ-201/08\, ГМУЗ-201/11\, ГМУЗ-201/12\, ГМУЗ-201/1
- 2а\, ГМУЗ-201/13\, ГМУЗ-201/13а\, ГМУЗД-201\nURALCAMPUS_SY
- NC_ID:6f0c2a6c710df98a119f759a7b7692e3\nURALCAMPUS_SOURCE:inueco:teacher:
- 49a9546d-de0a-11ef-ad92-04421acb877d
+ ч\nПара: 6 пара\nДополнительно: ГМУЗм-201/02\,
+  ГМУЗм-201/03\, ГМУЗм-201/05\, ГМУЗм-201/06\, ГМУЗм-2
+ 01/07\, ГМУЗм-201/07а\, ГМУЗм-201/07б\, ГМУЗм-201/08\, 
+ ГМУЗм-201/12\, ГМУЗм-201/13\, ГМУЗм-201/16\nURALCAMPUS_SYN
+ C_ID:9ee424e0169d92c6895b6063a9c063eb\nURALCAMPUS_SOURCE:inueco:teacher:4
+ 9a9546d-de0a-11ef-ad92-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:802b090ebddecc6700f100036ae7faa4@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261224T183000
+DTEND;TZID=Asia/Yekaterinburg:20261224T194000
+SUMMARY:Муниципальное управление и местное 
+ самоуправление (Зачет)
+LOCATION:ауд. 312\, Комсомольский проспект 113А
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nПреподаватель: Орлов Павел Алексееви
+ ч\nПара: 7 пара\nДополнительно: ГМУм-104\nURALC
+ AMPUS_SYNC_ID:802b090ebddecc6700f100036ae7faa4\nURALCAMPUS_SOURCE:inueco:
+ teacher:49a9546d-de0a-11ef-ad92-04421acb877d
 END:VEVENT
 END:VCALENDAR
