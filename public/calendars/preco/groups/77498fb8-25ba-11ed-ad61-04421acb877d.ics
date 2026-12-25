@@ -18,188 +18,429 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e9db82438ee547e24827a84ef545956c@uralcampus-calendar-pages
+UID:41a6c22e94c0bc824e7dfbf8d9c04af0@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261130T135000
-DTEND;TZID=Asia/Yekaterinburg:20261130T152000
+DTSTART;TZID=Asia/Yekaterinburg:20261225T083000
+DTEND;TZID=Asia/Yekaterinburg:20261225T100000
+SUMMARY:История (Аудиторные занятия)
+LOCATION:ауд. 312\, Комсомольский проспект 115
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: 142к\nПара: 1 пара\nДополнительно: Вор
+ онцов М.В.\nURALCAMPUS_SYNC_ID:41a6c22e94c0bc824e7dfbf8d9c04af0\nU
+ RALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:b4545f35357343ae7f1d0dba9aec7e5d@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T101000
+DTEND;TZID=Asia/Yekaterinburg:20261225T114000
+SUMMARY:Математика (Аудиторные занятия)
+LOCATION:ауд. 312\, Комсомольский проспект 115
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: 142к\nПара: 2 пара\nДополнительно: Шал
+ гина С.В.\nURALCAMPUS_SYNC_ID:b4545f35357343ae7f1d0dba9aec7e5d\nURA
+ LCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:0ed8afcfcf960f12b0d7555409449420@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T120000
+DTEND;TZID=Asia/Yekaterinburg:20261225T133000
+SUMMARY:Информатика (Аудиторные занятия)
+LOCATION:ауд. 411\, Комсомольский проспект 115
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: 142к\nПара: 3 пара\nДополнительно: Чер
+ аева О.А.\nURALCAMPUS_SYNC_ID:0ed8afcfcf960f12b0d7555409449420\nURA
+ LCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:14730d81c4cfaeaab00de42ff1ee9c77@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T135000
+DTEND;TZID=Asia/Yekaterinburg:20261225T152000
+SUMMARY:Литература (Аудиторные занятия)
+LOCATION:ауд. 419\, Комсомольский проспект 115
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: 142к\nПара: 4 пара\nДополнительно: Гер
+ асимова К.Е.\nURALCAMPUS_SYNC_ID:14730d81c4cfaeaab00de42ff1ee9c7
+ 7\nURALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:38bab7070446e1074ec288c7dd55643c@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261228T135000
+DTEND;TZID=Asia/Yekaterinburg:20261228T152000
 SUMMARY:Иностранный язык (Аудиторные заняти
  я)
 LOCATION:ауд. 312\, Комсомольский проспект 115
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
  уппа: 142к\nПара: 4 пара\nДополнительно: Пре
- дигер Ю.О.\nURALCAMPUS_SYNC_ID:e9db82438ee547e24827a84ef545956c\nU
+ дигер Ю.О.\nURALCAMPUS_SYNC_ID:38bab7070446e1074ec288c7dd55643c\nU
  RALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:c1e621f4179cbdb24f3a9925ed7fe907@uralcampus-calendar-pages
+UID:1aa8e2251f97038d6eb4d5cf8ee52280@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261130T153000
-DTEND;TZID=Asia/Yekaterinburg:20261130T170000
+DTSTART;TZID=Asia/Yekaterinburg:20261228T153000
+DTEND;TZID=Asia/Yekaterinburg:20261228T170000
 SUMMARY:Биология (Аудиторные занятия)
 LOCATION:ауд. 312\, Комсомольский проспект 115
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
  уппа: 142к\nПара: 5 пара\nДополнительно: Сат
- аева М.Р.\nURALCAMPUS_SYNC_ID:c1e621f4179cbdb24f3a9925ed7fe907\nURA
+ аева М.Р.\nURALCAMPUS_SYNC_ID:1aa8e2251f97038d6eb4d5cf8ee52280\nURA
  LCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:5eb3c8de42471b544c8ae0f5f9f2f72b@uralcampus-calendar-pages
+UID:6320fa9bc38658305514ee0f9c95c694@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261130T171000
-DTEND;TZID=Asia/Yekaterinburg:20261130T182000
+DTSTART;TZID=Asia/Yekaterinburg:20261228T171000
+DTEND;TZID=Asia/Yekaterinburg:20261228T182000
 SUMMARY:Математика (Аудиторные занятия)
 LOCATION:ауд. 312\, Комсомольский проспект 115
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
  уппа: 142к\nПара: 6 пара\nДополнительно: Шал
- гина С.В.\nURALCAMPUS_SYNC_ID:5eb3c8de42471b544c8ae0f5f9f2f72b\nURA
+ гина С.В.\nURALCAMPUS_SYNC_ID:6320fa9bc38658305514ee0f9c95c694\nURA
  LCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:1543a5397e0e04b1b21316b22cc67cab@uralcampus-calendar-pages
+UID:120c184f0bc14d61a0646fdb35eae7a4@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261201T135000
-DTEND;TZID=Asia/Yekaterinburg:20261201T152000
-SUMMARY:Русский язык (Аудиторные занятия)
-LOCATION:ауд. 419\, Комсомольский проспект 115
-DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
- уппа: 142к\nПара: 4 пара\nДополнительно: Кор
- остина Е.А.\nURALCAMPUS_SYNC_ID:1543a5397e0e04b1b21316b22cc67cab\
- nURALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
-END:VEVENT
-BEGIN:VEVENT
-UID:55d3965cead3e88e8207419f65ffd5be@uralcampus-calendar-pages
-DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261201T153000
-DTEND;TZID=Asia/Yekaterinburg:20261201T170000
-SUMMARY:Обществознание (Аудиторные занятия)
-LOCATION:ауд. 419\, Комсомольский проспект 115
-DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
- уппа: 142к\nПара: 5 пара\nДополнительно: Вор
- онцов М.В.\nURALCAMPUS_SYNC_ID:55d3965cead3e88e8207419f65ffd5be\nU
- RALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
-END:VEVENT
-BEGIN:VEVENT
-UID:3bb31a6e39e9c52384f7049d880e3363@uralcampus-calendar-pages
-DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261202T083000
-DTEND;TZID=Asia/Yekaterinburg:20261202T100000
-SUMMARY:Химия (Аудиторные занятия)
-LOCATION:ауд. 312\, Комсомольский проспект 115
-DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
- уппа: 142к\nПара: 1 пара\nДополнительно: Кож
- евникова Е.Б.\nURALCAMPUS_SYNC_ID:3bb31a6e39e9c52384f7049d880e3
- 363\nURALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
-END:VEVENT
-BEGIN:VEVENT
-UID:3f7e33c7bb44f84e087b010d69f5fec6@uralcampus-calendar-pages
-DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261202T101000
-DTEND;TZID=Asia/Yekaterinburg:20261202T114000
+DTSTART;TZID=Asia/Yekaterinburg:20270112T135000
+DTEND;TZID=Asia/Yekaterinburg:20270112T152000
 SUMMARY:Физика (Аудиторные занятия)
 LOCATION:ауд. 312\, Комсомольский проспект 115
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
- уппа: 142к\nПара: 2 пара\nДополнительно: Бал
- ыкова О.В.\nURALCAMPUS_SYNC_ID:3f7e33c7bb44f84e087b010d69f5fec6\nU
+ уппа: 142к\nПара: 4 пара\nДополнительно: Бал
+ ыкова О.В.\nURALCAMPUS_SYNC_ID:120c184f0bc14d61a0646fdb35eae7a4\nU
  RALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:b7791f32840e16d8f94ce33dca0f1606@uralcampus-calendar-pages
+UID:8e05144a9709b4c4675114153fc7dcea@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261202T120000
-DTEND;TZID=Asia/Yekaterinburg:20261202T133000
+DTSTART;TZID=Asia/Yekaterinburg:20270112T153000
+DTEND;TZID=Asia/Yekaterinburg:20270112T170000
 SUMMARY:География (Аудиторные занятия)
-LOCATION:ауд. 420\, Комсомольский проспект 115
+LOCATION:ауд. 312\, Комсомольский проспект 115
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
- уппа: 142к\nПара: 3 пара\nДополнительно: Пат
- раков Н.И.\nURALCAMPUS_SYNC_ID:b7791f32840e16d8f94ce33dca0f1606\nU
+ уппа: 142к\nПара: 5 пара\nДополнительно: Пат
+ раков Н.И.\nURALCAMPUS_SYNC_ID:8e05144a9709b4c4675114153fc7dcea\nU
  RALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:4a1ed58901afa213f14011b80818affb@uralcampus-calendar-pages
+UID:423507d44cffc409400dc9c5e48d3344@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261202T135000
-DTEND;TZID=Asia/Yekaterinburg:20261202T152000
+DTSTART;TZID=Asia/Yekaterinburg:20270112T171000
+DTEND;TZID=Asia/Yekaterinburg:20270112T182000
+SUMMARY:Обществознание (Аудиторные занятия)
+LOCATION:ауд. 312\, Комсомольский проспект 115
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: 142к\nПара: 6 пара\nДополнительно: Вор
+ онцов М.В.\nURALCAMPUS_SYNC_ID:423507d44cffc409400dc9c5e48d3344\nU
+ RALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:6fc7967cdb5157c01c96f0ad0c3a1be6@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270113T083000
+DTEND;TZID=Asia/Yekaterinburg:20270113T100000
+SUMMARY:Информатика (Аудиторные занятия)
+LOCATION:ауд. 412\, Комсомольский проспект 115
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: 142к\nПара: 1 пара\nДополнительно: Чер
+ аева О.А.\nURALCAMPUS_SYNC_ID:6fc7967cdb5157c01c96f0ad0c3a1be6\nURA
+ LCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:36130fddecc8a6a3ed16477ecb5f236e@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270113T101000
+DTEND;TZID=Asia/Yekaterinburg:20270113T114000
+SUMMARY:Химия (Аудиторные занятия)
+LOCATION:ауд. 312\, Комсомольский проспект 115
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: 142к\nПара: 2 пара\nДополнительно: Кож
+ евникова Е.Б.\nURALCAMPUS_SYNC_ID:36130fddecc8a6a3ed16477ecb5f2
+ 36e\nURALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:2f48ae6340053699b895106f43319cef@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270113T120000
+DTEND;TZID=Asia/Yekaterinburg:20270113T133000
+SUMMARY:История (Аудиторные занятия)
+LOCATION:ауд. 312\, Комсомольский проспект 115
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: 142к\nПара: 3 пара\nДополнительно: Вор
+ онцов М.В.\nURALCAMPUS_SYNC_ID:2f48ae6340053699b895106f43319cef\nU
+ RALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:a802e39b09b38bbdac24e537f409159a@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270114T083000
+DTEND;TZID=Asia/Yekaterinburg:20270114T100000
+SUMMARY:Математика (Аудиторные занятия)
+LOCATION:ауд. 312\, Комсомольский проспект 115
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: 142к\nПара: 1 пара\nДополнительно: Шал
+ гина С.В.\nURALCAMPUS_SYNC_ID:a802e39b09b38bbdac24e537f409159a\nURA
+ LCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:463d37809b6774c3c42c1dbd585c8d3b@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270114T101000
+DTEND;TZID=Asia/Yekaterinburg:20270114T114000
+SUMMARY:Математика (Аудиторные занятия)
+LOCATION:ауд. 312\, Комсомольский проспект 115
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: 142к\nПара: 2 пара\nДополнительно: Шал
+ гина С.В.\nURALCAMPUS_SYNC_ID:463d37809b6774c3c42c1dbd585c8d3b\nURA
+ LCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:2068c5dc992de0e961dbad53e9554af2@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270114T120000
+DTEND;TZID=Asia/Yekaterinburg:20270114T133000
+SUMMARY:История (Аудиторные занятия)
+LOCATION:ауд. 312\, Комсомольский проспект 115
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: 142к\nПара: 3 пара\nДополнительно: Вор
+ онцов М.В.\nURALCAMPUS_SYNC_ID:2068c5dc992de0e961dbad53e9554af2\nU
+ RALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:692ba6037421698b475360d7d5371ac5@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270114T135000
+DTEND;TZID=Asia/Yekaterinburg:20270114T152000
+SUMMARY:Индивидуальный проект (Аудиторные з
+ анятия)
+LOCATION:ауд. 312\, Комсомольский проспект 115
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: 142к\nПара: 4 пара\nДополнительно: Кор
+ балев И.А.\nURALCAMPUS_SYNC_ID:692ba6037421698b475360d7d5371ac5\nU
+ RALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:b3c8552b5c3e3ac1f4d18020b655552d@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270115T083000
+DTEND;TZID=Asia/Yekaterinburg:20270115T100000
+SUMMARY:Русский язык (Аудиторные занятия)
+LOCATION:ауд. 312\, Комсомольский проспект 115
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: 142к\nПара: 1 пара\nДополнительно: Кор
+ остина Е.А.\nURALCAMPUS_SYNC_ID:b3c8552b5c3e3ac1f4d18020b655552d\
+ nURALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:dd56483617f00cceb22d29672b8cee13@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270115T101000
+DTEND;TZID=Asia/Yekaterinburg:20270115T114000
+SUMMARY:Литература (Аудиторные занятия)
+LOCATION:ауд. 312\, Комсомольский проспект 115
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: 142к\nПара: 2 пара\nДополнительно: Гер
+ асимова К.Е.\nURALCAMPUS_SYNC_ID:dd56483617f00cceb22d29672b8cee1
+ 3\nURALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:a4aca1451f3cef225eb5fe57398b3e6b@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270118T101000
+DTEND;TZID=Asia/Yekaterinburg:20270118T114000
 SUMMARY:Физическая культура (Аудиторные зан
  ятия)
 LOCATION:ауд. Спортзал\, Комсомольский просп
  ект 115
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
- уппа: 142к\nПара: 4 пара\nДополнительно: Мед
- ведева Д.С.\nURALCAMPUS_SYNC_ID:4a1ed58901afa213f14011b80818affb\
+ уппа: 142к\nПара: 2 пара\nДополнительно: Мед
+ ведева Д.С.\nURALCAMPUS_SYNC_ID:a4aca1451f3cef225eb5fe57398b3e6b\
  nURALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:151cc01a7466b7672908f9e46ac06681@uralcampus-calendar-pages
+UID:04fce5f833f78df3c7cd61807a31bbd3@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261203T083000
-DTEND;TZID=Asia/Yekaterinburg:20261203T100000
-SUMMARY:История (Аудиторные занятия)
-LOCATION:ауд. 312\, Комсомольский проспект 115
-DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
- уппа: 142к\nПара: 1 пара\nДополнительно: Вор
- онцов М.В.\nURALCAMPUS_SYNC_ID:151cc01a7466b7672908f9e46ac06681\nU
- RALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
-END:VEVENT
-BEGIN:VEVENT
-UID:a227f3756db9b4f4b0a267f1fcab7f73@uralcampus-calendar-pages
-DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261203T101000
-DTEND;TZID=Asia/Yekaterinburg:20261203T114000
-SUMMARY:Введение в специальность (Аудиторны
- е занятия)
-LOCATION:ауд. 312\, Комсомольский проспект 115
-DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
- уппа: 142к\nПара: 2 пара\nДополнительно: Кор
- балев И.А.\nURALCAMPUS_SYNC_ID:a227f3756db9b4f4b0a267f1fcab7f73\nU
- RALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
-END:VEVENT
-BEGIN:VEVENT
-UID:d0c4e039fc83aa189cf4d16781cb475e@uralcampus-calendar-pages
-DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261203T120000
-DTEND;TZID=Asia/Yekaterinburg:20261203T133000
+DTSTART;TZID=Asia/Yekaterinburg:20270118T120000
+DTEND;TZID=Asia/Yekaterinburg:20270118T133000
 SUMMARY:Основы безопасности и защиты Родины
   (Аудиторные занятия)
-LOCATION:ауд. 312\, Комсомольский проспект 115
+LOCATION:ауд. 420\, Комсомольский проспект 115
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
  уппа: 142к\nПара: 3 пара\nДополнительно: Кор
- балев И.А.\nURALCAMPUS_SYNC_ID:d0c4e039fc83aa189cf4d16781cb475e\nU
+ балев И.А.\nURALCAMPUS_SYNC_ID:04fce5f833f78df3c7cd61807a31bbd3\nU
  RALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:16631e74de87580eb272f825452fb1ca@uralcampus-calendar-pages
+UID:dbf8b25060b3ea15f764f4bbdc8465a5@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261204T083000
-DTEND;TZID=Asia/Yekaterinburg:20261204T100000
+DTSTART;TZID=Asia/Yekaterinburg:20270118T135000
+DTEND;TZID=Asia/Yekaterinburg:20270118T152000
+SUMMARY:Биология (Аудиторные занятия)
+LOCATION:ауд. 312\, Комсомольский проспект 115
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: 142к\nПара: 4 пара\nДополнительно: Сат
+ аева М.Р.\nURALCAMPUS_SYNC_ID:dbf8b25060b3ea15f764f4bbdc8465a5\nURA
+ LCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:97a127e7282589fe08abc406633ec046@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270118T153000
+DTEND;TZID=Asia/Yekaterinburg:20270118T170000
+SUMMARY:Иностранный язык (Аудиторные заняти
+ я)
+LOCATION:ауд. 312\, Комсомольский проспект 115
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: 142к\nПара: 5 пара\nДополнительно: Пре
+ дигер Ю.О.\nURALCAMPUS_SYNC_ID:97a127e7282589fe08abc406633ec046\nU
+ RALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:ceab585a07ca1d6a7a1615b22d4c8a8e@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270119T135000
+DTEND;TZID=Asia/Yekaterinburg:20270119T152000
+SUMMARY:Физика (Аудиторные занятия)
+LOCATION:ауд. 312\, Комсомольский проспект 115
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: 142к\nПара: 4 пара\nДополнительно: Бал
+ ыкова О.В.\nURALCAMPUS_SYNC_ID:ceab585a07ca1d6a7a1615b22d4c8a8e\nU
+ RALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:b064b9ee2ab1c604e8ed495c3c480379@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270119T153000
+DTEND;TZID=Asia/Yekaterinburg:20270119T170000
+SUMMARY:География (Аудиторные занятия)
+LOCATION:ауд. 312\, Комсомольский проспект 115
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: 142к\nПара: 5 пара\nДополнительно: Пат
+ раков Н.И.\nURALCAMPUS_SYNC_ID:b064b9ee2ab1c604e8ed495c3c480379\nU
+ RALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:1f61e963e34859e812beaa2bbf5e3e3e@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270119T171000
+DTEND;TZID=Asia/Yekaterinburg:20270119T182000
 SUMMARY:Обществознание (Аудиторные занятия)
 LOCATION:ауд. 312\, Комсомольский проспект 115
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
- уппа: 142к\nПара: 1 пара\nДополнительно: Вор
- онцов М.В.\nURALCAMPUS_SYNC_ID:16631e74de87580eb272f825452fb1ca\nU
+ уппа: 142к\nПара: 6 пара\nДополнительно: Вор
+ онцов М.В.\nURALCAMPUS_SYNC_ID:1f61e963e34859e812beaa2bbf5e3e3e\nU
  RALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:46fcea99eba6d98a4f65d515923b85ea@uralcampus-calendar-pages
+UID:baffa05ed04044164f88d7e943d4e67f@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261204T101000
-DTEND;TZID=Asia/Yekaterinburg:20261204T114000
+DTSTART;TZID=Asia/Yekaterinburg:20270120T083000
+DTEND;TZID=Asia/Yekaterinburg:20270120T100000
+SUMMARY:Информатика (Аудиторные занятия)
+LOCATION:ауд. 412\, Комсомольский проспект 115
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: 142к\nПара: 1 пара\nДополнительно: Чер
+ аева О.А.\nURALCAMPUS_SYNC_ID:baffa05ed04044164f88d7e943d4e67f\nURA
+ LCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:380153b9a41a0ba96541820f57319a45@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270120T101000
+DTEND;TZID=Asia/Yekaterinburg:20270120T114000
+SUMMARY:Химия (Аудиторные занятия)
+LOCATION:ауд. 312\, Комсомольский проспект 115
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: 142к\nПара: 2 пара\nДополнительно: Кож
+ евникова Е.Б.\nURALCAMPUS_SYNC_ID:380153b9a41a0ba96541820f57319
+ a45\nURALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:98fc60060eb2b1e6065746228f78e342@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270120T120000
+DTEND;TZID=Asia/Yekaterinburg:20270120T133000
+SUMMARY:История (Аудиторные занятия)
+LOCATION:ауд. 312\, Комсомольский проспект 115
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: 142к\nПара: 3 пара\nДополнительно: Вор
+ онцов М.В.\nURALCAMPUS_SYNC_ID:98fc60060eb2b1e6065746228f78e342\nU
+ RALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:963cd196b98ad29a4d08f400d8170111@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270121T083000
+DTEND;TZID=Asia/Yekaterinburg:20270121T100000
+SUMMARY:Математика (Аудиторные занятия)
+LOCATION:ауд. 312\, Комсомольский проспект 115
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: 142к\nПара: 1 пара\nДополнительно: Шал
+ гина С.В.\nURALCAMPUS_SYNC_ID:963cd196b98ad29a4d08f400d8170111\nURA
+ LCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:fe6e68cb047f672d74149cb9e0d8f42f@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270121T101000
+DTEND;TZID=Asia/Yekaterinburg:20270121T114000
+SUMMARY:Математика (Аудиторные занятия)
+LOCATION:ауд. 312\, Комсомольский проспект 115
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: 142к\nПара: 2 пара\nДополнительно: Шал
+ гина С.В.\nURALCAMPUS_SYNC_ID:fe6e68cb047f672d74149cb9e0d8f42f\nURA
+ LCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:23df043fdb26910491c7c2fcdec67eb2@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270121T120000
+DTEND;TZID=Asia/Yekaterinburg:20270121T133000
+SUMMARY:Обществознание (Аудиторные занятия)
+LOCATION:ауд. 312\, Комсомольский проспект 115
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: 142к\nПара: 3 пара\nДополнительно: Вор
+ онцов М.В.\nURALCAMPUS_SYNC_ID:23df043fdb26910491c7c2fcdec67eb2\nU
+ RALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:857264c48c280fce1cdfb49dd974d62d@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270122T083000
+DTEND;TZID=Asia/Yekaterinburg:20270122T100000
+SUMMARY:Русский язык (Аудиторные занятия)
+LOCATION:ауд. 312\, Комсомольский проспект 115
+DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
+ уппа: 142к\nПара: 1 пара\nДополнительно: Кор
+ остина Е.А.\nURALCAMPUS_SYNC_ID:857264c48c280fce1cdfb49dd974d62d\
+ nURALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:5369f41e47a1db52602a067fb6d1268d@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270122T101000
+DTEND;TZID=Asia/Yekaterinburg:20270122T114000
 SUMMARY:Литература (Аудиторные занятия)
 LOCATION:ауд. 312\, Комсомольский проспект 115
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
  уппа: 142к\nПара: 2 пара\nДополнительно: Гер
- асимова К.Е.\nURALCAMPUS_SYNC_ID:46fcea99eba6d98a4f65d515923b85e
- a\nURALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
+ асимова К.Е.\nURALCAMPUS_SYNC_ID:5369f41e47a1db52602a067fb6d1268
+ d\nURALCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
 END:VEVENT
 BEGIN:VEVENT
-UID:a229ec3db6002f508a78e8e13285165f@uralcampus-calendar-pages
+UID:4ee2320bc2de38c1d5137c3d0553f8fe@uralcampus-calendar-pages
 DTSTAMP:19700101T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261204T120000
-DTEND;TZID=Asia/Yekaterinburg:20261204T133000
+DTSTART;TZID=Asia/Yekaterinburg:20270122T120000
+DTEND;TZID=Asia/Yekaterinburg:20270122T133000
 SUMMARY:Информатика (Аудиторные занятия)
-LOCATION:ауд. 411\, Комсомольский проспект 115
+LOCATION:ауд. 412\, Комсомольский проспект 115
 DESCRIPTION:Источник: Урал Кампус (Колледж)\nГр
  уппа: 142к\nПара: 3 пара\nДополнительно: Чер
- аева О.А.\nURALCAMPUS_SYNC_ID:a229ec3db6002f508a78e8e13285165f\nURA
+ аева О.А.\nURALCAMPUS_SYNC_ID:4ee2320bc2de38c1d5137c3d0553f8fe\nURA
  LCAMPUS_SOURCE:preco:group:77498fb8-25ba-11ed-ad61-04421acb877d
 END:VEVENT
 END:VCALENDAR
