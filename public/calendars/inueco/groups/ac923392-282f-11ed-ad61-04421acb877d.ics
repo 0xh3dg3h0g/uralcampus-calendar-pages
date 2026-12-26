@@ -17,4 +17,30 @@ TZNAME:+05
 DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:78333156b15f575e130450bbe37960bd@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261226T101000
+DTEND;TZID=Asia/Yekaterinburg:20261226T114000
+SUMMARY:Административный процесс (Лекция)
+LOCATION:ауд. 0
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: ЮЗ-401\nПара: 2 пара\nДополнитель
+ но: Черепашкин А. С.\nURALCAMPUS_SYNC_ID:78333156b15f575e13
+ 0450bbe37960bd\nURALCAMPUS_SOURCE:inueco:group:ac923392-282f-11ed-ad61-04
+ 421acb877d
+END:VEVENT
+BEGIN:VEVENT
+UID:c6cd8b85d090b18423c19239af2f841d@uralcampus-calendar-pages
+DTSTAMP:19700101T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261226T120000
+DTEND;TZID=Asia/Yekaterinburg:20261226T133000
+SUMMARY:Административный процесс (Лекция)
+LOCATION:ауд. 0
+DESCRIPTION:Источник: Урал Кампус (Университе
+ т)\nГруппа: ЮЗ-401\nПара: 3 пара\nДополнитель
+ но: Черепашкин А. С.\nURALCAMPUS_SYNC_ID:c6cd8b85d090b18423
+ c19239af2f841d\nURALCAMPUS_SOURCE:inueco:group:ac923392-282f-11ed-ad61-04
+ 421acb877d
+END:VEVENT
 END:VCALENDAR
